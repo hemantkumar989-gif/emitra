@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>हेमंत ई-मित्र एवं मोबाइल स्टोर | Hemant E-Mitra &amp; Mobile Store</title>
+  <meta name="description" content="हेमंत ई-मित्र एवं मोबाइल स्टोर - राजस्थान सरकार अधिकृत ई-मित्र कियोस्क, जन आधार, जाति-मूल निवास, पेंशन सत्यापन, कीपैड मोबाइल, ओरिजिनल एक्सेसरीज, फास्ट चार्जर व फोटो स्टूडियो। संचालक: हेमंत जी (9829611435)">
+  <meta name="theme-color" content="#0f172a">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='25' fill='%230f172a'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-size='50' fill='%23f59e0b' font-weight='bold'>H</text></svg>">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0f7ff',
+              100: '#e0effe',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              900: '#0f172a',
+              950: '#020617',
+            },
+            accent: {
+              amber: '#f59e0b',
+              emerald: '#10b981',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-500 selection:text-slate-950 pb-16 md:pb-0">
+
+  <!-- ================= SLIM COMPACT TOP BAR ================= -->
+  <div class="bg-slate-950 text-slate-300 text-xs py-1.5 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1.5">
+      <div class="flex items-center gap-2 flex-wrap justify-center sm:justify-start">
+        <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-400">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span id="store-status">दुकान खुली है (9:00 AM - 9:00 PM)</span>
+        </span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span class="text-slate-300 font-medium text-[11px] flex items-center gap-1">
+          <i class="fa-solid fa-location-dot text-amber-400"></i> 70/13, गुलाब बाड़ी, अजमेर
+        </span>
+      </div>
+
+      <div class="flex items-center gap-3 text-xs">
+        <a href="tel:9829611435" class="hover:text-amber-400 transition font-bold text-slate-200 flex items-center gap-1">
+          <i class="fa-solid fa-phone text-amber-400"></i> +91 9829611435
+        </a>
+        <span class="text-slate-700">|</span>
+        <!-- Language Switcher Pill -->
+        <div class="flex items-center bg-slate-900 rounded-lg p-0.5 border border-slate-700 text-[11px] font-bold">
+          <span class="px-2 py-0.5 rounded bg-blue-600 text-white shadow-xs">🇮🇳 हिंदी</span>
+          <a href="en.html" class="px-2 py-0.5 rounded text-slate-400 hover:text-white transition">🇬🇧 English</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SLIM NAVBAR ================= -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between nav-compact">
+        
+        <!-- Brand Monogram & Name -->
+        <a href="index.html" class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-slate-950 text-amber-400 flex items-center justify-center font-black text-lg shadow-xs">
+            H
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-extrabold text-base sm:text-lg text-slate-900 leading-none">
+                हेमंत <span class="text-blue-600">ई-मित्र</span>
+              </span>
+              <span class="text-[10px] font-bold bg-amber-100 text-amber-800 px-1.5 py-0.2 rounded">
+                &amp; मोबाइल
+              </span>
+            </div>
+            <p class="text-[10px] text-slate-500 font-medium leading-tight">ऑनलाइन सरकारी सेवाएं &amp; मोबाइल केंद्र</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links (Slim) -->
+        <nav class="hidden md:flex items-center gap-5 text-sm font-bold text-slate-700">
+          <a href="index.html" class="nav-link-item active">होम</a>
+          <a href="services.html" class="nav-link-item hover:text-blue-600">सभी सेवाएं</a>
+          <a href="forms.html" class="nav-link-item hover:text-blue-600 flex items-center gap-1.5">
+            <span>ई-मित्र फॉर्म</span>
+            <span class="px-1.5 py-0.2 text-[10px] bg-red-600 text-white rounded-full font-black animate-pulse">75+</span>
+          </a>
+          <a href="documents.html" class="nav-link-item hover:text-blue-600">कागजात चेकलिस्ट</a>
+          <a href="about.html" class="nav-link-item hover:text-blue-600">हमारे बारे में (Owner)</a>
+          <a href="contact.html" class="nav-link-item hover:text-blue-600">संपर्क व पता</a>
+        </nav>
+
+        <!-- Right Quick Actions -->
+        <div class="hidden sm:flex items-center gap-2.5">
+          <a href="tel:9829611435" class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 transition">
+            <i class="fa-solid fa-phone text-blue-600 mr-1"></i> 9829611435
+          </a>
+          <a href="https://wa.me/919829611435?text=Namaste%20Hemant%20ji" target="_blank" class="px-3.5 py-1.5 rounded-lg text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-500 transition shadow-xs">
+            <i class="fa-brands fa-whatsapp text-sm mr-1"></i> व्हाट्सएप
+          </a>
+        </div>
+
+        <!-- Mobile Menu Hamburger -->
+        <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100">
+          <i class="fa-solid fa-bars text-lg" id="menu-icon"></i>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 py-3 space-y-1 text-sm font-semibold">
+      <a href="index.html" class="block py-2 px-3 text-blue-600 bg-blue-50 rounded-lg">होम (Home)</a>
+      <a href="services.html" class="block py-2 px-3 text-slate-800 hover:bg-slate-50 rounded-lg">सभी सेवाएं &amp; क्या-क्या लगेगा</a>
+      <a href="forms.html" class="block py-2 px-3 text-slate-800 hover:bg-slate-50 rounded-lg flex items-center justify-between">
+        <span class="flex items-center gap-2"><i class="fa-solid fa-file-pdf text-red-600"></i> ई-मित्र फॉर्म डाउनलोड</span>
+        <span class="px-2 py-0.5 text-[10px] bg-red-600 text-white rounded-full font-extrabold">75+ PDF</span>
+      </a>
+      <a href="documents.html" class="block py-2 px-3 text-slate-800 hover:bg-slate-50 rounded-lg">कागजात चेकलिस्ट (Documents)</a>
+      <a href="about.html" class="block py-2 px-3 text-slate-800 hover:bg-slate-50 rounded-lg">हमारे बारे में (संचालक हेमंत जी)</a>
+      <a href="contact.html" class="block py-2 px-3 text-slate-800 hover:bg-slate-50 rounded-lg">दुकान पता एवं संपर्क</a>
+      <div class="pt-2 flex gap-2 border-t border-slate-100">
+        <a href="tel:9829611435" class="flex-1 py-2 text-center bg-slate-900 text-white rounded-lg text-xs font-bold">कॉल करें</a>
+        <a href="https://wa.me/919829611435" target="_blank" class="flex-1 py-2 text-center bg-emerald-600 text-white rounded-lg text-xs font-bold">व्हाट्सएप</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= NEW FEATURE BANNER: 75+ FORMS DOWNLOAD ================= -->
+  <div class="bg-gradient-to-r from-red-600 via-amber-600 to-orange-600 text-white py-2.5 px-4 shadow-xs">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5 text-center sm:text-left">
+      <div class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded-lg bg-white/20 text-white flex items-center justify-center text-sm shrink-0">
+          <i class="fa-solid fa-cloud-arrow-down"></i>
+        </span>
+        <div>
+          <h3 class="text-xs sm:text-sm font-extrabold flex items-center gap-1.5 justify-center sm:justify-start">
+            <span>नवीनतम सुविधा: राजस्थान ई-मित्र के सभी 75+ सरकारी फॉर्म मुफ्त डाउनलोड करें!</span>
+            <span class="px-1.5 py-0.2 rounded-full text-[10px] font-black bg-white text-red-600 uppercase">New</span>
+          </h3>
+          <p class="text-[11px] text-white/90">जाति, मूल निवास, राशन कार्ड, पेंशन, शपथ पत्र, आय प्रमाण पत्र PDF में उपलब्ध</p>
+        </div>
+      </div>
+      <a href="forms.html" class="px-3.5 py-1.5 rounded-lg bg-white text-slate-950 font-black text-xs hover:bg-amber-100 transition whitespace-nowrap flex items-center gap-1.5 shadow-xs">
+        <i class="fa-solid fa-download text-red-600"></i>
+        <span>फॉर्म डाउनलोड करें →</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="relative bg-gradient-to-b from-slate-900 via-slate-900 to-slate-950 text-white py-12 sm:py-16 overflow-hidden">
+    <!-- Background image overlay -->
+    <div class="absolute inset-0 opacity-15 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1600&q=80');"></div>
+    
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <div class="lg:col-span-8 space-y-5 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-amber-300 text-xs font-bold border border-white/15">
+            <i class="fa-solid fa-certificate text-amber-400"></i>
+            <span>राजस्थान सरकार अधिकृत ई-मित्र कियोस्क कोड युक्त केंद्र</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">
+            हेमंत ई-मित्र एवं मोबाइल सेंटर
+          </h1>
+
+          <p class="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            जन आधार, मूल निवास, जाति प्रमाण पत्र, पेंशन वार्षिक सत्यापन, तत्काल मनी ट्रांसफर, ब्रांडेड कीपैड फोन, फास्ट चार्जर, 21D ग्लास और पासपोर्ट फोटो — <strong>सभी काम एक ही भरोसेमंद जगह पर</strong>।
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
+            <a href="services.html" class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs sm:text-sm font-bold shadow-md transition flex items-center gap-2">
+              <i class="fa-solid fa-list-check"></i>
+              <span>सभी सेवाएं &amp; जरूरी कागजात</span>
+            </a>
+            <a href="forms.html" class="px-5 py-3 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs sm:text-sm font-bold shadow-md transition flex items-center gap-2">
+              <i class="fa-solid fa-file-pdf"></i>
+              <span>75+ सरकारी फॉर्म डाउनलोड</span>
+            </a>
+            <a href="https://wa.me/919829611435?text=Namaste%20Hemant%20ji,%20mujhe%20service%20chahiye" target="_blank" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold shadow-md transition flex items-center gap-2">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>व्हाट्सएप पर संपर्क</span>
+            </a>
+            <a href="about.html" class="px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-bold border border-white/20 transition">
+              संचालक परिचय
+            </a>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-white/10 text-xs text-left">
+            <div>
+              <span class="text-amber-400 font-bold block text-sm">10+ वर्ष</span>
+              <span class="text-slate-400">ग्राहकों का अटूट विश्वास</span>
+            </div>
+            <div>
+              <span class="text-emerald-400 font-bold block text-sm">100% शुद्ध</span>
+              <span class="text-slate-400">त्रुटिहीन ऑनलाइन फॉर्म</span>
+            </div>
+            <div>
+              <span class="text-blue-400 font-bold block text-sm">फेस ऑथेंटिकेशन</span>
+              <span class="text-slate-400">चेहरे से पेंशन सत्यापन</span>
+            </div>
+            <div>
+              <span class="text-purple-400 font-bold block text-sm">ओरिजिनल सामान</span>
+              <span class="text-slate-400">वारंटी सहित मोबाइल पार्ट्स</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Quick Card -->
+        <div class="lg:col-span-4">
+          <div class="bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl p-6 text-white space-y-4 shadow-xl">
+            <div class="flex items-center gap-3 border-b border-white/10 pb-3">
+              <div class="w-12 h-12 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center text-xl font-black">
+                H
+              </div>
+              <div>
+                <h2 class="font-bold text-base">हेमंत जी (संचालक)</h2>
+                <p class="text-xs text-amber-300">अधिकृत ई-मित्र व मोबाइल रिटेलर</p>
+              </div>
+            </div>
+
+            <div class="space-y-2.5 text-xs text-slate-200">
+              <div class="flex items-center gap-2">
+                <i class="fa-solid fa-phone text-amber-400 w-4"></i>
+                <span><strong>कॉल:</strong> +91 9829611435</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <i class="fa-brands fa-whatsapp text-emerald-400 w-4"></i>
+                <span><strong>व्हाट्सएप:</strong> 9829611435</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <i class="fa-solid fa-clock text-blue-400 w-4"></i>
+                <span><strong>समय:</strong> सुबह 9:00 AM से रात 9:00 PM</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <i class="fa-solid fa-location-dot text-rose-400 w-4 mt-0.5"></i>
+                <span><strong>पता:</strong> 70/13, गुलाब बाड़ी, मेयो कॉलेज गेट के पास, अजमेर</span>
+              </div>
+            </div>
+
+            <div class="pt-2 flex flex-col gap-2">
+              <a href="tel:9829611435" class="block w-full py-2.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs text-center rounded-xl transition">
+                <i class="fa-solid fa-phone mr-1"></i> अभी कॉल करें
+              </a>
+              <a href="https://share.google/nCwB6sUEXRJrtbm10" target="_blank" class="block w-full py-2 bg-white/15 hover:bg-white/25 text-white font-bold text-xs text-center rounded-xl transition border border-white/20">
+                <i class="fa-solid fa-map-location-dot text-amber-400 mr-1"></i> Google Maps लोकेशन देखें
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 5 CATEGORIES SHOWCASE (WITH REAL GOOGLE/UNSPLASH IMAGES) ================= -->
+  <section class="py-14 sm:py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-200">
+          Our Main Categories
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+          हमारी प्रमुख 5 सेवाएं एवं उत्पाद श्रेणियां
+        </h2>
+        <p class="text-slate-600 text-xs sm:text-sm">
+          प्रत्येक सेवा के लिए क्या-क्या दस्तावेज चाहिए, उसकी पूरी जानकारी समर्पित पेज पर दी गई है।
+        </p>
+      </div>
+
+      <!-- Categories Cards Grid with Images -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Card 1: Rajasthan e-Mitra -->
+        <div class="pro-card flex flex-col justify-between">
+          <div>
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=700&q=80" alt="Rajasthan Govt e-Mitra Services" loading="lazy">
+              <span class="absolute top-3 left-3 bg-blue-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-md shadow-xs">
+                Govt. Authorized
+              </span>
+            </div>
+            <div class="p-5 space-y-3">
+              <h3 class="text-lg font-bold text-slate-900">1. राजस्थान सरकार ई-मित्र सेवाएं</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                जन आधार नया व संशोधन, मूल निवास, जाति प्रमाण पत्र (SC/ST/OBC/EWS), पेंशन वार्षिक फेस-सत्यापन, डिजिटल जमाबंदी व नक्शा, राशन कार्ड व बिजली बिल।
+              </p>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="req-badge"><i class="fa-solid fa-file-check text-blue-500"></i> आधार कार्ड</span>
+                <span class="req-badge"><i class="fa-solid fa-file-check text-blue-500"></i> जन आधार</span>
+                <span class="req-badge"><i class="fa-solid fa-file-check text-blue-500"></i> बैंक पासबुक</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-5 pt-0">
+            <a href="services.html#emitra" class="block w-full py-2.5 bg-slate-100 hover:bg-blue-600 hover:text-white text-blue-700 font-bold text-xs text-center rounded-xl transition">
+              सभी ई-मित्र सेवाएं व कागजात देखें &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: Mobile Store & Accessories -->
+        <div class="pro-card flex flex-col justify-between">
+          <div>
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=700&q=80" alt="Mobile Phones & Accessories" loading="lazy">
+              <span class="absolute top-3 left-3 bg-amber-500 text-slate-950 text-[10px] font-black px-2.5 py-1 rounded-md shadow-xs">
+                New In Store
+              </span>
+            </div>
+            <div class="p-5 space-y-3">
+              <h3 class="text-lg font-bold text-slate-900">2. मोबाइल फोन एवं ओरिजिनल एक्सेसरीज</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                itel, Jio, Nokia, Lava के मजबूत कीपैड फोन, 18W/33W फास्ट चार्जर, Type-C केबल, 21D टेम्पर्ड ग्लास (फ्री फिटिंग), ईयरफोन, नेकबैंड व बैक कवर।
+              </p>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="req-badge"><i class="fa-solid fa-shield text-amber-500"></i> 1 साल वारंटी</span>
+                <span class="req-badge"><i class="fa-solid fa-bolt text-amber-500"></i> फास्ट चार्जिंग</span>
+                <span class="req-badge"><i class="fa-solid fa-award text-amber-500"></i> 100% ओरिजिनल</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-5 pt-0">
+            <a href="services.html#mobile" class="block w-full py-2.5 bg-slate-100 hover:bg-amber-500 hover:text-slate-950 text-slate-900 font-bold text-xs text-center rounded-xl transition">
+              मोबाइल प्रॉडक्ट्स देखें &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3: Central Govt, PAN & Identity -->
+        <div class="pro-card flex flex-col justify-between">
+          <div>
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=700&q=80" alt="Identity Cards and PAN Card" loading="lazy">
+              <span class="absolute top-3 left-3 bg-purple-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-md shadow-xs">
+                UIDAI / NSDL
+              </span>
+            </div>
+            <div class="p-5 space-y-3">
+              <h3 class="text-lg font-bold text-slate-900">3. पहचान पत्र, पैन कार्ड &amp; EPFO</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                आधार PVC कार्ड ऑर्डर, 2 घंटे में e-PAN कार्ड, नया वोटर ID, पासपोर्ट आवेदन, EPFO पीएफ निकासी क्लेम (Form 19/31), उद्यम रजिस्ट्रेशन व FSSAI फूड लाइसेंस।
+              </p>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="req-badge"><i class="fa-solid fa-id-card text-purple-500"></i> आधार लिंक</span>
+                <span class="req-badge"><i class="fa-solid fa-clock text-purple-500"></i> 2 घंटे में e-PAN</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-5 pt-0">
+            <a href="services.html#central" class="block w-full py-2.5 bg-slate-100 hover:bg-purple-600 hover:text-white text-purple-700 font-bold text-xs text-center rounded-xl transition">
+              पहचान व कानूनी सेवाएं &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 4: Banking, Money Transfer & Travel -->
+        <div class="pro-card flex flex-col justify-between">
+          <div>
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=700&q=80" alt="Banking AEPS and Travel" loading="lazy">
+              <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-md shadow-xs">
+                तत्काल बैंकिंग सेवा
+              </span>
+            </div>
+            <div class="p-5 space-y-3">
+              <h3 class="text-lg font-bold text-slate-900">4. बैंकिंग, कैश निकासी &amp; IRCTC टिकट</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                आधार से अंगूठा लगाकर कैश निकालें (AEPS), किसी भी बैंक में तुरंत मनी ट्रांसफर, क्रेडिट कार्ड स्वाइप, IRCTC कन्फर्म व तत्काल ट्रेन टिकट, बस व फ्लाइट टिकट।
+              </p>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="req-badge"><i class="fa-solid fa-fingerprint text-emerald-500"></i> फिंगरप्रिंट कैश</span>
+                <span class="req-badge"><i class="fa-solid fa-train text-emerald-500"></i> तत्काल बुकिंग</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-5 pt-0">
+            <a href="services.html#banking" class="block w-full py-2.5 bg-slate-100 hover:bg-emerald-600 hover:text-white text-emerald-700 font-bold text-xs text-center rounded-xl transition">
+              बैंकिंग &amp; टिकटिंग देखें &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 5: Photo Studio & Printing (NO RATES DISPLAYED) -->
+        <div class="pro-card flex flex-col justify-between">
+          <div>
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=80" alt="Passport Photo and Xerox" loading="lazy">
+              <span class="absolute top-3 left-3 bg-rose-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-md shadow-xs">
+                10 Mins Ready
+              </span>
+            </div>
+            <div class="p-5 space-y-3">
+              <h3 class="text-lg font-bold text-slate-900">5. पासपोर्ट फोटो, लेमिनेशन &amp; फोटोकॉपी</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                10 मिनट में पासपोर्ट साइज फोटो (कोट-सूट/बैकग्राउंड चेंजिंग सहित), हाई-स्पीड लेजर फोटोकॉपी, कलर प्रिंट, हेवी माइक्रोन लेमिनेशन एवं हिंदी/इंग्लिश टाइपिंग।
+              </p>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="req-badge"><i class="fa-solid fa-camera text-rose-500"></i> 10 मिनट में फोटो</span>
+                <span class="req-badge"><i class="fa-solid fa-file-shield text-rose-500"></i> हेवी लेमिनेशन</span>
+                <span class="req-badge"><i class="fa-solid fa-keyboard text-rose-500"></i> सरकारी टाइपिंग</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-5 pt-0">
+            <a href="services.html#printing" class="block w-full py-2.5 bg-slate-100 hover:bg-rose-600 hover:text-white text-rose-700 font-bold text-xs text-center rounded-xl transition">
+              फोटो &amp; प्रिंटिंग सेवाएं &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 6: Documents Checklist Feature Card -->
+        <div class="pro-card bg-gradient-to-br from-slate-900 to-brand-950 text-white p-6 flex flex-col justify-between">
+          <div class="space-y-4">
+            <span class="text-[11px] font-bold text-amber-400 uppercase tracking-widest">Document Guide</span>
+            <h3 class="text-xl font-black">दुकान आने से पहले क्या-क्या कागजात लाएं?</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              जन आधार, पेंशन, जाति-मूल निवास, राशन कार्ड और पैन कार्ड के लिए आवश्यक सभी कागजातों की संपूर्ण सूची तैयार की गई है।
+            </p>
+            <ul class="text-xs text-slate-400 space-y-1.5">
+              <li><i class="fa-solid fa-check text-emerald-400 mr-1.5"></i> एक ही चक्कर में काम पूरा करवाएं</li>
+              <li><i class="fa-solid fa-check text-emerald-400 mr-1.5"></i> व्हाट्सएप पर सीधे लिस्ट मंगवाएं</li>
+              <li><i class="fa-solid fa-check text-emerald-400 mr-1.5"></i> ऑफलाइन तैयार फॉर्म दुकान पर उपलब्ध</li>
+            </ul>
+          </div>
+          <div class="pt-4">
+            <a href="documents.html" class="block w-full py-2.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs text-center rounded-xl transition">
+              पूरी दस्तावेज चेकलिस्ट देखें &rarr;
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= REAL SHOP PHOTOS & LOCATION (FROM JUSTDIAL - GULAB BARI, AJMER) ================= -->
+  <section class="py-14 sm:py-16 bg-slate-100 border-t border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100/80 px-3 py-1 rounded-full border border-emerald-300 inline-block mb-2">
+            <i class="fa-solid fa-store mr-1"></i> वास्तविक दुकान की तस्वीरें (Actual Shop Photos)
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+            पथारिया कम्युनिकेशन / हेमंत ई-मित्र एवं मोबाइल सेंटर
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1">
+            <i class="fa-solid fa-location-dot text-rose-500 mr-1"></i> <strong>70/13, गुलाब बाड़ी, मेयो कॉलेज गेट के पास, अजमेर</strong> • समय: सुबह 9:00 बजे से रात 9:00 बजे तक
+          </p>
+        </div>
+
+        <div class="flex items-center gap-2 flex-wrap">
+          <a href="https://share.google/nCwB6sUEXRJrtbm10" target="_blank" class="px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition flex items-center gap-2 shadow-xs">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <span>Google Maps पर लोकेशन</span>
+          </a>
+          <a href="https://www.justdial.com/Ajmer/Patharia-Communication-Gulab-Bari/9999PX145-X145-140415222638-N6G6_BZDET" target="_blank" class="px-3.5 py-2.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 text-xs font-bold transition flex items-center gap-1.5 shadow-xs">
+            <i class="fa-solid fa-arrow-up-right-from-square text-amber-600"></i>
+            <span>Justdial पेज</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Real Photos Grid (Justdial Verified) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+        <!-- Photo 1: Signboard / Front -->
+        <div class="group relative rounded-2xl overflow-hidden border border-slate-300/80 shadow-xs hover:shadow-md transition bg-white">
+          <div class="aspect-4/3 overflow-hidden bg-slate-200">
+            <img src="images/shop-front-signboard.jpg" alt="दुकान का मुख्य बोर्ड - पथारिया कम्युनिकेशन" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+          </div>
+          <div class="p-3 bg-white">
+            <span class="text-[10px] font-bold text-blue-600 uppercase">मुख्य बोर्ड</span>
+            <h4 class="text-xs font-bold text-slate-900 mt-0.5">पथारिया कम्युनिकेशन (हेमंत ई-मित्र)</h4>
+            <p class="text-[11px] text-slate-500">70/13 गुलाब बाड़ी, अजमेर</p>
+          </div>
+        </div>
+
+        <!-- Photo 2: Service Counter -->
+        <div class="group relative rounded-2xl overflow-hidden border border-slate-300/80 shadow-xs hover:shadow-md transition bg-white">
+          <div class="aspect-4/3 overflow-hidden bg-slate-200">
+            <img src="images/shop-counter.jpg" alt="सेवा काउंटर व ग्राहक सुविधा" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+          </div>
+          <div class="p-3 bg-white">
+            <span class="text-[10px] font-bold text-emerald-600 uppercase">ग्राहक सर्विस काउंटर</span>
+            <h4 class="text-xs font-bold text-slate-900 mt-0.5">कियोस्क सेवा एवं टोकन व्यवस्था</h4>
+            <p class="text-[11px] text-slate-500">त्वरित एवं पारदर्शी सेवा</p>
+          </div>
+        </div>
+
+        <!-- Photo 3: Computer Workstation -->
+        <div class="group relative rounded-2xl overflow-hidden border border-slate-300/80 shadow-xs hover:shadow-md transition bg-white">
+          <div class="aspect-4/3 overflow-hidden bg-slate-200">
+            <img src="images/shop-workstation.jpg" alt="ऑनलाइन फॉर्म वर्कस्टेशन" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+          </div>
+          <div class="p-3 bg-white">
+            <span class="text-[10px] font-bold text-purple-600 uppercase">डिजिटल वर्कस्टेशन</span>
+            <h4 class="text-xs font-bold text-slate-900 mt-0.5">हाई-स्पीड ऑनलाइन फॉर्म व स्कैनिंग</h4>
+            <p class="text-[11px] text-slate-500">लेजर प्रिंटर व बायोमेट्रिक टूल्स</p>
+          </div>
+        </div>
+
+        <!-- Photo 4: Mobile Accessories Display -->
+        <div class="group relative rounded-2xl overflow-hidden border border-slate-300/80 shadow-xs hover:shadow-md transition bg-white">
+          <div class="aspect-4/3 overflow-hidden bg-slate-200">
+            <img src="images/shop-accessories.jpg" alt="मोबाइल एक्सेसरीज व चार्जर" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+          </div>
+          <div class="p-3 bg-white">
+            <span class="text-[10px] font-bold text-amber-600 uppercase">मोबाइल गैलरी</span>
+            <h4 class="text-xs font-bold text-slate-900 mt-0.5">ओरिजिनल चार्जर, केबल व ग्लास</h4>
+            <p class="text-[11px] text-slate-500">ब्रांडेड कीपैड मोबाइल फोन</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Location & Direction Quick Banner -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-xs flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-4 text-center md:text-left flex-col md:flex-row">
+          <div class="w-12 h-12 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-map-pin"></i>
+          </div>
+          <div>
+            <span class="text-[11px] font-bold text-rose-600 uppercase tracking-wider">दुकान का सटीक पता (Store Address)</span>
+            <h3 class="text-sm sm:text-base font-extrabold text-slate-900 mt-0.5">
+              70/13, गुलाब बाड़ी, मेयो कॉलेज गेट के पास, अजमेर (राजस्थान) - 305007
+            </h3>
+            <p class="text-xs text-slate-500 mt-0.5">
+              दुकान का समय: सुबह 9:00 बजे से रात 9:00 बजे तक (सातों दिन सेवा में उपस्थित)
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2.5 w-full md:w-auto">
+          <a href="https://share.google/nCwB6sUEXRJrtbm10" target="_blank" class="flex-1 md:flex-none px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs text-center transition flex items-center justify-center gap-2 shadow-xs">
+            <i class="fa-solid fa-diamond-turn-right"></i>
+            <span>रास्ता देखें (Directions)</span>
+          </a>
+          <a href="tel:9829611435" class="flex-1 md:flex-none px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-blue-600 text-white font-bold text-xs text-center transition flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-phone"></i>
+            <span>9829611435</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= ABOUT OWNER SNAPSHOT SECTION ================= -->
+  <section class="py-14 sm:py-20 bg-white border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <div class="lg:col-span-4">
+          <div class="relative rounded-2xl overflow-hidden shadow-lg border border-slate-200 aspect-4/3 bg-slate-900 flex items-center justify-center p-8 text-center">
+            <div class="space-y-3">
+              <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-tr from-amber-500 to-amber-300 text-slate-950 flex items-center justify-center text-3xl font-black ring-4 ring-white/20">
+                H
+              </div>
+              <h3 class="text-xl font-black text-white">हेमंत जी</h3>
+              <p class="text-xs text-amber-300 font-semibold">कियोस्क संचालक &amp; डिजिटल कंसलटेंट</p>
+              <span class="inline-block px-3 py-1 bg-white/10 rounded-full text-[11px] text-slate-300 border border-white/10">
+                10+ वर्षों का अनुभव
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 space-y-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-200">
+            About The Owner &amp; Center
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+            "ग्राहकों का विश्वास और सही काम — यही हमारी पहचान है।"
+          </h2>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            नमस्कार! मैं <strong>हेमंत</strong>, हेमंत ई-मित्र एवं मोबाइल स्टोर का संचालक। हमारा उद्देश्य हर नागरिक और विद्यार्थी को सरकारी योजनाओं व ऑनलाइन सेवाओं का लाभ बिना किसी परेशानी, बिना चक्कर काटे और 100% सही तरीके से पहुंचाना है।
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-700 font-medium">
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-circle-check text-emerald-600"></i>
+              <span>राजस्थान सरकार प्रमाणित ई-मित्र कोड</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-circle-check text-emerald-600"></i>
+              <span>डबल-चेक करके शून्य-त्रुटि फॉर्म भरना</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-circle-check text-emerald-600"></i>
+              <span>बुजुर्गों के लिए फेस ऑथेंटिकेशन सुविधा</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-circle-check text-emerald-600"></i>
+              <span>ब्रांड वारंटी वाले ओरिजिनल मोबाइल सामान</span>
+            </div>
+          </div>
+          <div class="pt-2">
+            <a href="about.html" class="inline-flex items-center gap-2 text-xs font-bold text-blue-600 hover:text-blue-800">
+              <span>हमारे बारे में और विस्तार से पढ़ें</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-slate-950 text-slate-400 text-xs py-10 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 border-b border-slate-800 pb-6">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-amber-500 text-slate-950 font-black flex items-center justify-center text-lg">H</div>
+          <div>
+            <span class="font-bold text-white text-base">हेमंत ई-मित्र एवं मोबाइल स्टोर</span>
+            <p class="text-[11px] text-slate-500">राजस्थान सरकार अधिकृत कियोस्क • संचालक: हेमंत जी</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 text-xs font-semibold">
+          <a href="index.html" class="hover:text-white">होम</a>
+          <a href="services.html" class="hover:text-white">सेवाएं</a>
+          <a href="documents.html" class="hover:text-white">कागजात</a>
+          <a href="about.html" class="hover:text-white">परिचय</a>
+          <a href="contact.html" class="hover:text-white">संपर्क</a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-xs border-b border-slate-800 pb-6">
+        <div>
+          <h4 class="text-white font-bold text-sm mb-2">हेमंत ई-मित्र एवं मोबाइल</h4>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            राजस्थान सरकार द्वारा अधिकृत ई-मित्र कियोस्क। विश्वसनीयता एवं त्वरित सेवा हमारा संकल्प है।
+          </p>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-sm mb-2">दुकान का सटीक पता</h4>
+          <p class="text-slate-300">70/13, गुलाब बाड़ी, मेयो कॉलेज गेट के पास, अजमेर (राज.) 305007</p>
+          <a href="https://share.google/nCwB6sUEXRJrtbm10" target="_blank" class="inline-flex items-center gap-1.5 text-amber-400 hover:underline mt-2 font-bold">
+            <i class="fa-solid fa-map-location-dot"></i> Google Maps लोकेशन
+          </a>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-sm mb-2">दुकान समय (Timings)</h4>
+          <p class="text-slate-300">सोमवार से रविवार: <strong>9:00 AM - 9:00 PM</strong></p>
+          <p class="text-emerald-400 mt-1 font-semibold">सातों दिन खुली रहती है</p>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-sm mb-2">सीधा संपर्क</h4>
+          <p class="text-slate-300">संचालक: हेमंत जी</p>
+          <p class="text-slate-300 mt-1"><i class="fa-solid fa-phone text-amber-400 mr-1"></i> +91 9829611435</p>
+          <p class="text-slate-300 mt-1"><i class="fa-solid fa-envelope text-amber-400 mr-1"></i> hkpemitra@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-slate-500">
+        <p>&copy; <span id="current-year">2026</span> हेमंत ई-मित्र एवं मोबाइल स्टोर (70/13 गुलाब बाड़ी, अजमेर)। सर्वाधिकार सुरक्षित।</p>
+        <p>हेल्पलाइन: +91 9829611435 | hkpemitra@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/919829611435?text=Namaste%20Hemant%20ji" target="_blank" class="fixed bottom-20 sm:bottom-6 right-5 z-50 flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-3 rounded-full shadow-2xl whatsapp-glow transition" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp text-2xl"></i>
+    <span class="hidden md:inline font-bold text-xs">WhatsApp Help</span>
+  </a>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-40 bg-white border-t border-slate-200 py-2 px-4 flex items-center justify-between gap-3 shadow-lg md:hidden">
+    <a href="tel:9829611435" class="flex-1 flex items-center justify-center gap-2 py-2.5 bg-slate-950 text-white rounded-xl text-xs font-bold">
+      <i class="fa-solid fa-phone text-amber-400"></i>
+      <span>कॉल करें</span>
+    </a>
+    <a href="https://wa.me/919829611435" target="_blank" class="flex-1 flex items-center justify-center gap-2 py-2.5 bg-emerald-600 text-white rounded-xl text-xs font-bold">
+      <i class="fa-brands fa-whatsapp text-base"></i>
+      <span>व्हाट्सएप</span>
+    </a>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

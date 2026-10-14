@@ -1,0 +1,752 @@
+[
+  {
+    "id": 1,
+    "title": "मूल निवास प्रमाण – पत्र आवेदन पत्र (Bonafied Certificate)",
+    "catId": "caste-domicile",
+    "category": "जाति व मूल निवास",
+    "icon": "fa-id-card",
+    "color": "blue",
+    "url": "https://achariyagroup.in/pdf/mul-niwas-rajasthan-form.pdf",
+    "filename": "mul-niwas-rajasthan-form.pdf"
+  },
+  {
+    "id": 2,
+    "title": "जाति प्रमाण-पत्र (General Cast Certificate )",
+    "catId": "caste-domicile",
+    "category": "जाति व मूल निवास",
+    "icon": "fa-id-card",
+    "color": "blue",
+    "url": "https://achariyagroup.in/pdf/generalCategory.pdf",
+    "filename": "generalCategory.pdf"
+  },
+  {
+    "id": 3,
+    "title": "जाति प्रमाण-पत्र (OBC CASTE APPLICATION FORM RAJASTHAN STATE )",
+    "catId": "caste-domicile",
+    "category": "जाति व मूल निवास",
+    "icon": "fa-id-card",
+    "color": "blue",
+    "url": "https://achariyagroup.in/pdf/OBC-CASTE-APPLICATION-FORM-RAJASTHAN-STATE.pdf",
+    "filename": "OBC-CASTE-APPLICATION-FORM-RAJASTHAN-STATE.pdf"
+  },
+  {
+    "id": 4,
+    "title": "जाति प्रमाण-पत्र (OBC CENTRAL NEW FORMAT 2024(Scholarship))",
+    "catId": "caste-domicile",
+    "category": "जाति व मूल निवास",
+    "icon": "fa-id-card",
+    "color": "blue",
+    "url": "https://achariyagroup.in/pdf/OBC-CENTRAL-NEW-FORMAT-2024.pdf",
+    "filename": "OBC-CENTRAL-NEW-FORMAT-2024.pdf"
+  },
+  {
+    "id": 5,
+    "title": "जाति प्रमाण-पत्र (SC_ST CASTE APPLICATION FORM Rajasthan)",
+    "catId": "caste-domicile",
+    "category": "जाति व मूल निवास",
+    "icon": "fa-id-card",
+    "color": "blue",
+    "url": "https://achariyagroup.in/pdf/SC_ST-CASTE-APPLICATION-FORM-2019.pdf",
+    "filename": "SC_ST-CASTE-APPLICATION-FORM-2019.pdf"
+  },
+  {
+    "id": 6,
+    "title": "जाति प्रमाण-पत्र (Caste Certificate for SC ST for Central )",
+    "catId": "caste-domicile",
+    "category": "जाति व मूल निवास",
+    "icon": "fa-id-card",
+    "color": "blue",
+    "url": "https://achariyagroup.in/pdf/Caste-Certificate-for-SC-ST-for-Central.pdf",
+    "filename": "Caste-Certificate-for-SC-ST-for-Central.pdf"
+  },
+  {
+    "id": 7,
+    "title": "आर्थिक रूप से कमजोर वर्ग (EWS) प्रमाण पत्र के लिए आवेदन पत्र",
+    "catId": "caste-domicile",
+    "category": "जाति व मूल निवास",
+    "icon": "fa-id-card",
+    "color": "blue",
+    "url": "https://achariyagroup.in/pdf/EWS-New-Form-3.pdf",
+    "filename": "EWS-New-Form-3.pdf"
+  },
+  {
+    "id": 8,
+    "title": "अल्पसंख्यक जाति प्रमाण-पत्र (Minority Caste Certificate)",
+    "catId": "caste-domicile",
+    "category": "जाति व मूल निवास",
+    "icon": "fa-id-card",
+    "color": "blue",
+    "url": "https://achariyagroup.in/pdf/Alapsankhayak_Jati_Parman_Patr.pdf",
+    "filename": "Alapsankhayak_Jati_Parman_Patr.pdf"
+  },
+  {
+    "id": 9,
+    "title": "न्यू राशन कार्ड आवेदन फॉर्म (Ration Card)",
+    "catId": "ration",
+    "category": "राशन कार्ड व शपथ-पत्र",
+    "icon": "fa-wheat-awn",
+    "color": "amber",
+    "url": "https://achariyagroup.in/pdf/new-Ration-card-application-form.pdf",
+    "filename": "new-Ration-card-application-form.pdf"
+  },
+  {
+    "id": 10,
+    "title": "राशन कार्ड में सुधार हेतु आवेदन फॉर्म (Ration Card)",
+    "catId": "ration",
+    "category": "राशन कार्ड व शपथ-पत्र",
+    "icon": "fa-wheat-awn",
+    "color": "amber",
+    "url": "https://achariyagroup.in/pdf/GAndE_1493702947052.pdf",
+    "filename": "GAndE_1493702947052.pdf"
+  },
+  {
+    "id": 11,
+    "title": "नाम जुडवाने हेतु शपथ-पत्र (Ration Card)",
+    "catId": "ration",
+    "category": "राशन कार्ड व शपथ-पत्र",
+    "icon": "fa-wheat-awn",
+    "color": "amber",
+    "url": "https://achariyagroup.in/pdf/Add-Name-sapath-patra.pdf",
+    "filename": "Add-Name-sapath-patra.pdf"
+  },
+  {
+    "id": 12,
+    "title": "नाम हटाने हेतु शपथ-पत्र (Ration Card)",
+    "catId": "ration",
+    "category": "राशन कार्ड व शपथ-पत्र",
+    "icon": "fa-wheat-awn",
+    "color": "amber",
+    "url": "https://achariyagroup.in/pdf/Remove-name-rasan-card-sapath-patra.pdf",
+    "filename": "Remove-name-rasan-card-sapath-patra.pdf"
+  },
+  {
+    "id": 13,
+    "title": "राशन कार्ड निरस्त करने हेतु शपथ-पत्र (Ration Card)",
+    "catId": "ration",
+    "category": "राशन कार्ड व शपथ-पत्र",
+    "icon": "fa-wheat-awn",
+    "color": "amber",
+    "url": "https://achariyagroup.in/pdf/Cancel-RAtion-card-sapath-patra.pdf",
+    "filename": "Cancel-RAtion-card-sapath-patra.pdf"
+  },
+  {
+    "id": 14,
+    "title": "शहरी क्षेत्र हेतु आवेदन पत्र",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/city_People.pdf",
+    "filename": "city_People.pdf"
+  },
+  {
+    "id": 15,
+    "title": "ग्रामीण क्षेत्र हेतु आवेदन पत्र",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/NFSA-Rural-Form-1.pdf",
+    "filename": "NFSA-Rural-Form-1.pdf"
+  },
+  {
+    "id": 16,
+    "title": "सामाजिक सुरक्षा पेंशन योजना आवेदन फॉर्म",
+    "catId": "pension-welfare",
+    "category": "पेंशन व समाज कल्याण",
+    "icon": "fa-hands-holding-child",
+    "color": "emerald",
+    "url": "https://achariyagroup.in/pdf/Pension-Application-Form.pdf",
+    "filename": "Pension-Application-Form.pdf"
+  },
+  {
+    "id": 17,
+    "title": "सामाजिक सुरक्षा पेंशन योजना (आय प्रमाण पत्र)",
+    "catId": "pension-welfare",
+    "category": "पेंशन व समाज कल्याण",
+    "icon": "fa-hands-holding-child",
+    "color": "emerald",
+    "url": "https://achariyagroup.in/pdf/Pension-Income-certificate1.pdf",
+    "filename": "Pension-Income-certificate1.pdf"
+  },
+  {
+    "id": 18,
+    "title": "पालनहार योजना हेतु आवेदन फॉर्म",
+    "catId": "pension-welfare",
+    "category": "पेंशन व समाज कल्याण",
+    "icon": "fa-hands-holding-child",
+    "color": "emerald",
+    "url": "https://achariyagroup.in/pdf/palanhar-application-form.pdf",
+    "filename": "palanhar-application-form.pdf"
+  },
+  {
+    "id": 19,
+    "title": "जन्म प्रमाण-पत्र ( Birth Certificate)",
+    "catId": "pehchan",
+    "category": "जन्म, मृत्यु व विवाह",
+    "icon": "fa-scroll",
+    "color": "rose",
+    "url": "https://achariyagroup.in/pdf/birthcertificate.pdf",
+    "filename": "birthcertificate.pdf"
+  },
+  {
+    "id": 20,
+    "title": "जन्म प्रमाण-पत्र 21 दिन ( Birth Certificate 21 Days)",
+    "catId": "pehchan",
+    "category": "जन्म, मृत्यु व विवाह",
+    "icon": "fa-scroll",
+    "color": "rose",
+    "url": "https://achariyagroup.in/pdf/BirthCertificate21Days.pdf",
+    "filename": "BirthCertificate21Days.pdf"
+  },
+  {
+    "id": 21,
+    "title": "जन्म प्रमाण-पत्र 1 महिना ( Birth Certificate 1 Month)",
+    "catId": "pehchan",
+    "category": "जन्म, मृत्यु व विवाह",
+    "icon": "fa-scroll",
+    "color": "rose",
+    "url": "https://achariyagroup.in/pdf/BirthCertificate1Month.pdf",
+    "filename": "BirthCertificate1Month.pdf"
+  },
+  {
+    "id": 22,
+    "title": "जन्म प्रमाण-पत्र 1 साल ( Birth Certificate 1 Year )",
+    "catId": "pehchan",
+    "category": "जन्म, मृत्यु व विवाह",
+    "icon": "fa-scroll",
+    "color": "rose",
+    "url": "https://achariyagroup.in/pdf/BirthCertificate1Year.pdf",
+    "filename": "BirthCertificate1Year.pdf"
+  },
+  {
+    "id": 23,
+    "title": "मृत्यू प्रमाण-पत्र ( Death Certificate)",
+    "catId": "pehchan",
+    "category": "जन्म, मृत्यु व विवाह",
+    "icon": "fa-scroll",
+    "color": "rose",
+    "url": "https://achariyagroup.in/pdf/deathcertificate.pdf",
+    "filename": "deathcertificate.pdf"
+  },
+  {
+    "id": 24,
+    "title": "विवाह प्रमाण-पत्र (Marriage Certificate)",
+    "catId": "pehchan",
+    "category": "जन्म, मृत्यु व विवाह",
+    "icon": "fa-scroll",
+    "color": "rose",
+    "url": "https://achariyagroup.in/pdf/vivahpanjiyan.pdf",
+    "filename": "vivahpanjiyan.pdf"
+  },
+  {
+    "id": 25,
+    "title": "श्रम विभाग : निर्माण श्रमिक सुलभ्य आवास योजना",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/aavas-yojna-application-form.pdf",
+    "filename": "aavas-yojna-application-form.pdf"
+  },
+  {
+    "id": 26,
+    "title": "आय प्रमाण-पत्र",
+    "catId": "income-scholarship",
+    "category": "आय व छात्रवृत्ति फॉर्म",
+    "icon": "fa-file-invoice-dollar",
+    "color": "indigo",
+    "url": "https://achariyagroup.in/pdf/INCOME-CERTIFICATE-4-PAGE-2_compressed.pdf",
+    "filename": "INCOME-CERTIFICATE-4-PAGE-2_compressed.pdf"
+  },
+  {
+    "id": 27,
+    "title": "आय प्रमाण-पत्र नया",
+    "catId": "income-scholarship",
+    "category": "आय व छात्रवृत्ति फॉर्म",
+    "icon": "fa-file-invoice-dollar",
+    "color": "indigo",
+    "url": "https://achariyagroup.in/pdf/आय-प्रमाण-धोषणा.pdf",
+    "filename": "आय-प्रमाण-धोषणा.pdf"
+  },
+  {
+    "id": 28,
+    "title": "आय प्रमाण-पत्र हेतु आवेदन फॉर्म नया (राजस्थान सरकार की विभिन्न छात्रवृति हेतु)",
+    "catId": "income-scholarship",
+    "category": "आय व छात्रवृत्ति फॉर्म",
+    "icon": "fa-file-invoice-dollar",
+    "color": "indigo",
+    "url": "https://achariyagroup.in/pdf/Scholarship-new-Income-Certificate-Form.pdf",
+    "filename": "Scholarship-new-Income-Certificate-Form.pdf"
+  },
+  {
+    "id": 29,
+    "title": "आय प्रमाण-पत्र हेतु आवेदन फॉर्म (राजस्थान सरकार की विभिन्न छात्रवृति हेतु)",
+    "catId": "income-scholarship",
+    "category": "आय व छात्रवृत्ति फॉर्म",
+    "icon": "fa-file-invoice-dollar",
+    "color": "indigo",
+    "url": "https://achariyagroup.in/pdf/Income-Certificate-for-Scholarship.pdf",
+    "filename": "Income-Certificate-for-Scholarship.pdf"
+  },
+  {
+    "id": 30,
+    "title": "बेरोगाजगारी भत्ते हेतु शपथ-पत्र",
+    "catId": "ration",
+    "category": "राशन कार्ड व शपथ-पत्र",
+    "icon": "fa-wheat-awn",
+    "color": "amber",
+    "url": "https://achariyagroup.in/pdf/berojgari-bhatta-sapath-patra.pdf",
+    "filename": "berojgari-bhatta-sapath-patra.pdf"
+  },
+  {
+    "id": 31,
+    "title": "निजी चरित्र सत्यापन का फॉर्म",
+    "catId": "police-legal",
+    "category": "पुलिस सत्यापन व विधिक फॉर्म",
+    "icon": "fa-scale-balanced",
+    "color": "purple",
+    "url": "https://achariyagroup.in/pdf/police-carecter-verification-certificate.pdf",
+    "filename": "police-carecter-verification-certificate.pdf"
+  },
+  {
+    "id": 32,
+    "title": "घरेलु नोकर का पुलिस चरित्र सत्यापन का फॉर्म",
+    "catId": "police-legal",
+    "category": "पुलिस सत्यापन व विधिक फॉर्म",
+    "icon": "fa-scale-balanced",
+    "color": "purple",
+    "url": "https://achariyagroup.in/pdf/Police-Certificate-for-Servant-Varification.pdf",
+    "filename": "Police-Certificate-for-Servant-Varification.pdf"
+  },
+  {
+    "id": 33,
+    "title": "किरायेदार के पुलिस चरित्र सत्यापन का फॉर्म",
+    "catId": "police-legal",
+    "category": "पुलिस सत्यापन व विधिक फॉर्म",
+    "icon": "fa-scale-balanced",
+    "color": "purple",
+    "url": "https://achariyagroup.in/pdf/Police-Certificate-for-tenent-verification.pdf",
+    "filename": "Police-Certificate-for-tenent-verification.pdf"
+  },
+  {
+    "id": 34,
+    "title": "नामांतरण के लिए प्रार्थना पत्र (Application for Mutation)",
+    "catId": "police-legal",
+    "category": "पुलिस सत्यापन व विधिक फॉर्म",
+    "icon": "fa-scale-balanced",
+    "color": "purple",
+    "url": "https://achariyagroup.in/pdf/Application-form-Mutation.pdf",
+    "filename": "Application-form-Mutation.pdf"
+  },
+  {
+    "id": 35,
+    "title": "गोदनामा हेतु आवेदन फॉर्म",
+    "catId": "police-legal",
+    "category": "पुलिस सत्यापन व विधिक फॉर्म",
+    "icon": "fa-scale-balanced",
+    "color": "purple",
+    "url": "https://achariyagroup.in/pdf/godnama-application-form.pdf",
+    "filename": "godnama-application-form.pdf"
+  },
+  {
+    "id": 36,
+    "title": "जन आधार आय प्रमाण पत्र ( JAN AADHAR INCOME FORM )",
+    "catId": "income-scholarship",
+    "category": "आय व छात्रवृत्ति फॉर्म",
+    "icon": "fa-file-invoice-dollar",
+    "color": "indigo",
+    "url": "https://achariyagroup.in/pdf/JanAadhar-Income-Forms.pdf",
+    "filename": "JanAadhar-Income-Forms.pdf"
+  },
+  {
+    "id": 37,
+    "title": "तारबंदी योजना हेतु आवेदन फॉर्म",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/taar-bandhi-application-form.pdf",
+    "filename": "taar-bandhi-application-form.pdf"
+  },
+  {
+    "id": 38,
+    "title": "कृषि यंत्रों के लिए सब्सिडी हेतु आवेदन फॉर्म ( Application for subsidy on farm implements )",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/KRASHI-yantro-anudan-application-form.pdf",
+    "filename": "KRASHI-yantro-anudan-application-form.pdf"
+  },
+  {
+    "id": 39,
+    "title": "फव्वारा पाईप लाईन के लिए सब्सिडी हेतु आवेदन फॉर्म ( Application for subsidy on farm implements )",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/FwaraPipelineSubsidyFom.pdf",
+    "filename": "FwaraPipelineSubsidyFom.pdf"
+  },
+  {
+    "id": 40,
+    "title": "हैसियत प्रमाण पत्र के लिए आवेदन फॉर्म ( Application for subsidy on farm implements )",
+    "catId": "income-scholarship",
+    "category": "आय व छात्रवृत्ति फॉर्म",
+    "icon": "fa-file-invoice-dollar",
+    "color": "indigo",
+    "url": "https://achariyagroup.in/pdf/हैसियत_प्रमाण_पत्र_के_लिए_आवेदन_पत्र.pdf",
+    "filename": "हैसियत_प्रमाण_पत्र_के_लिए_आवेदन_पत्र.pdf"
+  },
+  {
+    "id": 41,
+    "title": "Application form for NFSA Rural area",
+    "catId": "ration",
+    "category": "राशन कार्ड व शपथ-पत्र",
+    "icon": "fa-wheat-awn",
+    "color": "amber",
+    "url": "https://achariyagroup.in/pdf/Application%20form%20for%20NFSA%20Rural%20area.pdf",
+    "filename": "Application%20form%20for%20NFSA%20Rural%20area.pdf"
+  },
+  {
+    "id": 42,
+    "title": "Application form for NFSA Urban area",
+    "catId": "ration",
+    "category": "राशन कार्ड व शपथ-पत्र",
+    "icon": "fa-wheat-awn",
+    "color": "amber",
+    "url": "https://achariyagroup.in/pdf/Application%20form%20for%20NFSA%20Urban%20area.pdf",
+    "filename": "Application%20form%20for%20NFSA%20Urban%20area.pdf"
+  },
+  {
+    "id": 43,
+    "title": "Solvency Form",
+    "catId": "income-scholarship",
+    "category": "आय व छात्रवृत्ति फॉर्म",
+    "icon": "fa-file-invoice-dollar",
+    "color": "indigo",
+    "url": "https://achariyagroup.in/pdf/Solvency_Form.pdf",
+    "filename": "Solvency_Form.pdf"
+  },
+  {
+    "id": 44,
+    "title": "Seed licnese Form",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/Seed-licnese-Form.pdf",
+    "filename": "Seed-licnese-Form.pdf"
+  },
+  {
+    "id": 45,
+    "title": "PM Awas Yojana Urban Housing for All by 2022",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/PM-Awas-Yojana-Urban-Housing-for-All-by-2022.pdf",
+    "filename": "PM-Awas-Yojana-Urban-Housing-for-All-by-2022.pdf"
+  },
+  {
+    "id": 46,
+    "title": "Physical Verification Document",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/Physical_Verification_Document.pdf",
+    "filename": "Physical_Verification_Document.pdf"
+  },
+  {
+    "id": 47,
+    "title": "Lease Deed patta form",
+    "catId": "police-legal",
+    "category": "पुलिस सत्यापन व विधिक फॉर्म",
+    "icon": "fa-scale-balanced",
+    "color": "purple",
+    "url": "https://achariyagroup.in/pdf/Lease-Deed-patta-form.pdf",
+    "filename": "Lease-Deed-patta-form.pdf"
+  },
+  {
+    "id": 48,
+    "title": "IGSCCY Shapath Patra Format",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/IGSCCY-Shapath-Patra-Format.pdf",
+    "filename": "IGSCCY-Shapath-Patra-Format.pdf"
+  },
+  {
+    "id": 49,
+    "title": "EWS For State form",
+    "catId": "caste-domicile",
+    "category": "जाति व मूल निवास",
+    "icon": "fa-id-card",
+    "color": "blue",
+    "url": "https://achariyagroup.in/pdf/EWS-For-State-form.pdf",
+    "filename": "EWS-For-State-form.pdf"
+  },
+  {
+    "id": 50,
+    "title": "Digi Subsidy form",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/Digi-subsidy-form.pdf",
+    "filename": "Digi-subsidy-form.pdf"
+  },
+  {
+    "id": 51,
+    "title": "BONAFIED TSP",
+    "catId": "caste-domicile",
+    "category": "जाति व मूल निवास",
+    "icon": "fa-id-card",
+    "color": "blue",
+    "url": "https://achariyagroup.in/pdf/BONAFIED-TSP.pdf",
+    "filename": "BONAFIED-TSP.pdf"
+  },
+  {
+    "id": 52,
+    "title": "Application form Low Cost Onion Cold Storage",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/Application-form-Low-cost-onion-cold-storage.docx",
+    "filename": "Application-form-Low-cost-onion-cold-storage.docx"
+  },
+  {
+    "id": 53,
+    "title": "Bonafide Form",
+    "catId": "caste-domicile",
+    "category": "जाति व मूल निवास",
+    "icon": "fa-id-card",
+    "color": "blue",
+    "url": "https://achariyagroup.in/pdf/bonafide-form.pdf",
+    "filename": "bonafide-form.pdf"
+  },
+  {
+    "id": 54,
+    "title": "Bhumi heen praman pratra",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/Bhumi-heen-praman-pratra.pdf",
+    "filename": "Bhumi-heen-praman-pratra.pdf"
+  },
+  {
+    "id": 55,
+    "title": "Laghu krashak praman patra",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/Laghu-krashak-praman-patra.jpeg",
+    "filename": "Laghu-krashak-praman-patra.jpeg"
+  },
+  {
+    "id": 56,
+    "title": "डिग्गी अधिकारी रिपोर्ट फॉर्म Diggi Reports Forms",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/Diggi-Reports-Forms.pdf",
+    "filename": "Diggi-Reports-Forms.pdf"
+  },
+  {
+    "id": 57,
+    "title": "कृषि यंत्रो के लिए सब्सिडी हेतु आवदेन फॉर्म (farm implements )",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/farm-implements.pdf",
+    "filename": "farm-implements.pdf"
+  },
+  {
+    "id": 58,
+    "title": "कुसुम योजना सौर ऊर्जा फॉर्म Kusum Scheme Solar panel Application Form",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/Kusum-Scheme-Solar-panel-Application-Form.pdf",
+    "filename": "Kusum-Scheme-Solar-panel-Application-Form.pdf"
+  },
+  {
+    "id": 59,
+    "title": "जल हौज़ पर अनदुान हेतु Application for subsidy on Water Storage Tank",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/Application-for-subsidy-on-Water-Storage-Tank.pdf",
+    "filename": "Application-for-subsidy-on-Water-Storage-Tank.pdf"
+  },
+  {
+    "id": 60,
+    "title": "तारबन्दी योजना हेतु आवेदन फॉर्म Wire Fencing",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/Wire-Fencing.pdf",
+    "filename": "Wire-Fencing.pdf"
+  },
+  {
+    "id": 61,
+    "title": "नामांतरण के लिए प्रार्थना पत्र (Application for Mutation)",
+    "catId": "police-legal",
+    "category": "पुलिस सत्यापन व विधिक फॉर्म",
+    "icon": "fa-scale-balanced",
+    "color": "purple",
+    "url": "https://achariyagroup.in/pdf/Application-for-Mutation.pdf",
+    "filename": "Application-for-Mutation.pdf"
+  },
+  {
+    "id": 62,
+    "title": "शौचालय हेतु फॉर्म Shouchalay Form",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/Shouchalay-Form.pdf",
+    "filename": "Shouchalay-Form.pdf"
+  },
+  {
+    "id": 63,
+    "title": "मुख्यमंत्री कन्या शादी सहयोग योजना Application For Sahyog Scheme",
+    "catId": "pension-welfare",
+    "category": "पेंशन व समाज कल्याण",
+    "icon": "fa-hands-holding-child",
+    "color": "emerald",
+    "url": "https://achariyagroup.in/pdf/Application-For-Sahyog-Scheme.pdf",
+    "filename": "Application-For-Sahyog-Scheme.pdf"
+  },
+  {
+    "id": 64,
+    "title": "विवाह प्रमाण-पत्र (Marriage Certificate)",
+    "catId": "pehchan",
+    "category": "जन्म, मृत्यु व विवाह",
+    "icon": "fa-scroll",
+    "color": "rose",
+    "url": "https://achariyagroup.in/pdf/Marriage-Certificate.pdf",
+    "filename": "Marriage-Certificate.pdf"
+  },
+  {
+    "id": 65,
+    "title": "ठेकेदार का प्रमाण पत्र Labour Contractor Certificate",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/Labour-Contractor-Certificate.pdf",
+    "filename": "Labour-Contractor-Certificate.pdf"
+  },
+  {
+    "id": 66,
+    "title": "नियोजक का प्रमाण पत्र Labour Niyojak Certificate",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/Labour-Niyojak-Certificate.pdf",
+    "filename": "Labour-Niyojak-Certificate.pdf"
+  },
+  {
+    "id": 67,
+    "title": "राज श्री आवेदन फॉर्म Application For Rajshree",
+    "catId": "pension-welfare",
+    "category": "पेंशन व समाज कल्याण",
+    "icon": "fa-hands-holding-child",
+    "color": "emerald",
+    "url": "https://achariyagroup.in/pdf/Application-For-Rajshree.pdf",
+    "filename": "Application-For-Rajshree.pdf"
+  },
+  {
+    "id": 68,
+    "title": "दिव्यांग आवेदन फॉर्म Application For Disabililty",
+    "catId": "pension-welfare",
+    "category": "पेंशन व समाज कल्याण",
+    "icon": "fa-hands-holding-child",
+    "color": "emerald",
+    "url": "https://achariyagroup.in/pdf/Application-For-Disabililty.pdf",
+    "filename": "Application-For-Disabililty.pdf"
+  },
+  {
+    "id": 69,
+    "title": "प्रधानमंत्री आवास योजना ग्रामीण PM Aawas Rural",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/PM-Aawas-Rural.pdf",
+    "filename": "PM-Aawas-Rural.pdf"
+  },
+  {
+    "id": 70,
+    "title": "पशु छपरा टिन शेड Animal Chhapra Teen Shed",
+    "catId": "agriculture-housing",
+    "category": "कृषि व आवास योजनाएं",
+    "icon": "fa-tractor",
+    "color": "teal",
+    "url": "https://achariyagroup.in/pdf/Animal-Chhapra-Teen-Shed.pdf",
+    "filename": "Animal-Chhapra-Teen-Shed.pdf"
+  },
+  {
+    "id": 71,
+    "title": "परित्यक्ता पेंशन फॉर्म Abandonment Pension Form",
+    "catId": "pension-welfare",
+    "category": "पेंशन व समाज कल्याण",
+    "icon": "fa-hands-holding-child",
+    "color": "emerald",
+    "url": "https://achariyagroup.in/pdf/Abandonment-Pension-Form.pdf",
+    "filename": "Abandonment-Pension-Form.pdf"
+  },
+  {
+    "id": 72,
+    "title": "दिव्यांग चिकित्सा प्रमाण पत्र Disability Medical Certificate",
+    "catId": "pension-welfare",
+    "category": "पेंशन व समाज कल्याण",
+    "icon": "fa-hands-holding-child",
+    "color": "emerald",
+    "url": "https://achariyagroup.in/pdf/Disability-Medical-Certificate.pdf",
+    "filename": "Disability-Medical-Certificate.pdf"
+  },
+  {
+    "id": 73,
+    "title": "आंगनवाड़ी फॉर्म Anganwadi Form",
+    "catId": "pension-welfare",
+    "category": "पेंशन व समाज कल्याण",
+    "icon": "fa-hands-holding-child",
+    "color": "emerald",
+    "url": "https://achariyagroup.in/pdf/Anganwadi-Form.pdf",
+    "filename": "Anganwadi-Form.pdf"
+  },
+  {
+    "id": 74,
+    "title": "बेरोजगारी इंटर्नशिप प्रमाण पत्र Unemployment Internship Certificate",
+    "catId": "police-legal",
+    "category": "पुलिस सत्यापन व विधिक फॉर्म",
+    "icon": "fa-scale-balanced",
+    "color": "purple",
+    "url": "https://achariyagroup.in/pdf/Unemployment-Internship-Certificate.pdf",
+    "filename": "Unemployment-Internship-Certificate.pdf"
+  },
+  {
+    "id": 75,
+    "title": "मुख्यमंत्री कोरोना मृत्यु सहायता योजना फॉर्म Covid Death Claim Form",
+    "catId": "pension-welfare",
+    "category": "पेंशन व समाज कल्याण",
+    "icon": "fa-hands-holding-child",
+    "color": "emerald",
+    "url": "https://achariyagroup.in/pdf/Covid-Death-Claim-Form.pdf",
+    "filename": "Covid-Death-Claim-Form.pdf"
+  }
+]

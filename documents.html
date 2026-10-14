@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>जरूरी दस्तावेज चेकलिस्ट (Required Documents Checklist) | हेमंत ई-मित्र एवं मोबाइल स्टोर</title>
+  <meta name="description" content="ई-मित्र पर आने से पहले क्या-क्या दस्तावेज लाने होंगे? जन आधार, जाति प्रमाण पत्र, मूल निवास, पेंशन सत्यापन, राशन कार्ड, पैन कार्ड, ड्राइविंग लाइसेंस आदि की पूरी सूची। हेमंत ई-मित्र (9829611435)">
+  <meta name="theme-color" content="#0f172a">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='25' fill='%230f172a'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-size='50' fill='%23f59e0b' font-weight='bold'>H</text></svg>">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0f7ff',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              900: '#0f172a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-500 selection:text-slate-950 pb-16 md:pb-0">
+
+  <!-- ================= SLIM COMPACT TOP BAR ================= -->
+  <div class="bg-slate-950 text-slate-300 text-xs py-1.5 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1.5">
+      <div class="flex items-center gap-2 flex-wrap justify-center sm:justify-start">
+        <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-400">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span id="store-status">दुकान खुली है (9:00 AM - 9:00 PM)</span>
+        </span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span class="text-slate-300 font-medium text-[11px] flex items-center gap-1">
+          <i class="fa-solid fa-location-dot text-amber-400"></i> 70/13, गुलाब बाड़ी, अजमेर
+        </span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span class="hidden sm:inline text-slate-400 font-medium text-[11px]">संचालक: <strong>हेमंत जी</strong></span>
+      </div>
+
+      <div class="flex items-center gap-3 text-xs">
+        <a href="tel:9829611435" class="hover:text-amber-400 transition font-bold text-slate-200 flex items-center gap-1">
+          <i class="fa-solid fa-phone text-amber-400"></i> +91 9829611435
+        </a>
+        <span class="text-slate-700">|</span>
+        <!-- Language Switcher Pill -->
+        <div class="flex items-center bg-slate-900 rounded-lg p-0.5 border border-slate-700 text-[11px] font-bold">
+          <span class="px-2 py-0.5 rounded bg-blue-600 text-white shadow-xs">🇮🇳 हिंदी</span>
+          <a href="en.html" class="px-2 py-0.5 rounded text-slate-400 hover:text-white transition">🇬🇧 English</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SLIM NAVBAR ================= -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between nav-compact">
+        
+        <!-- Brand -->
+        <a href="index.html" class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-slate-950 text-amber-400 flex items-center justify-center font-black text-lg">H</div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-extrabold text-base sm:text-lg text-slate-900 leading-none">हेमंत <span class="text-blue-600">ई-मित्र</span></span>
+              <span class="text-[10px] font-bold bg-amber-100 text-amber-800 px-1.5 py-0.2 rounded">&amp; मोबाइल</span>
+            </div>
+            <p class="text-[10px] text-slate-500 font-medium leading-tight">ऑनलाइन सरकारी सेवाएं &amp; मोबाइल केंद्र</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-5 text-sm font-bold text-slate-700">
+          <a href="index.html" class="nav-link-item hover:text-blue-600">होम</a>
+          <a href="services.html" class="nav-link-item hover:text-blue-600">सभी सेवाएं</a>
+          <a href="forms.html" class="nav-link-item hover:text-blue-600 flex items-center gap-1.5">
+            <span>ई-मित्र फॉर्म</span>
+            <span class="px-1.5 py-0.2 text-[10px] bg-red-600 text-white rounded-full font-black animate-pulse">75+</span>
+          </a>
+          <a href="documents.html" class="nav-link-item active">जरूरी दस्तावेज सूची</a>
+          <a href="about.html" class="nav-link-item hover:text-blue-600">हमारे बारे में (Owner)</a>
+          <a href="contact.html" class="nav-link-item hover:text-blue-600">संपर्क व पता</a>
+        </nav>
+
+        <!-- CTAs -->
+        <div class="hidden sm:flex items-center gap-2.5">
+          <a href="tel:9829611435" class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 transition">
+            <i class="fa-solid fa-phone text-blue-600 mr-1"></i> 9829611435
+          </a>
+          <a href="https://wa.me/919829611435" target="_blank" class="px-3.5 py-1.5 rounded-lg text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-500 transition">
+            <i class="fa-brands fa-whatsapp text-sm mr-1"></i> व्हाट्सएप
+          </a>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100">
+          <i class="fa-solid fa-bars text-lg" id="menu-icon"></i>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="index.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-slate-700 hover:bg-slate-50">
+        <i class="fa-solid fa-house text-blue-600 w-5"></i> होम
+      </a>
+      <a href="services.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-slate-700 hover:bg-slate-50">
+        <i class="fa-solid fa-shapes text-blue-600 w-5"></i> सभी सेवाएं
+      </a>
+      <a href="forms.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-slate-700 hover:bg-slate-50 flex items-center justify-between">
+        <span class="flex items-center gap-2"><i class="fa-solid fa-file-pdf text-red-600 w-5"></i> ई-मित्र फॉर्म डाउनलोड</span>
+        <span class="px-2 py-0.5 text-[10px] bg-red-600 text-white rounded-full font-bold">75+ PDF</span>
+      </a>
+      <a href="documents.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-blue-600 bg-blue-50">
+        <i class="fa-solid fa-clipboard-check text-blue-600 w-5"></i> जरूरी दस्तावेज सूची
+      </a>
+      <a href="about.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-slate-700 hover:bg-slate-50">
+        <i class="fa-solid fa-user-tie text-blue-600 w-5"></i> हमारे बारे में (Owner)
+      </a>
+      <a href="contact.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-slate-700 hover:bg-slate-50">
+        <i class="fa-solid fa-location-dot text-blue-600 w-5"></i> संपर्क व पता
+      </a>
+      <div class="pt-2 border-t border-slate-100 flex gap-2">
+        <a href="tel:9829611435" class="flex-1 py-2 text-center rounded-lg text-xs font-bold bg-slate-900 text-white">कॉल करें</a>
+        <a href="https://wa.me/919829611435" target="_blank" class="flex-1 py-2 text-center rounded-lg text-xs font-bold bg-emerald-600 text-white">व्हाट्सएप</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO HEADER ================= -->
+  <section class="bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-white py-12 px-4 border-b border-slate-800 relative overflow-hidden">
+    <div class="max-w-5xl mx-auto text-center relative z-10">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold mb-4">
+        <i class="fa-solid fa-folder-open"></i> ई-मित्र पर आने से पहले अवश्य चेक करें
+      </div>
+      <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-3">
+        सरकारी सेवाओं के लिए <span class="text-amber-400">जरूरी दस्तावेज चेकलिस्ट</span>
+      </h1>
+      <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto mb-6">
+        हेमंत ई-मित्र पर आपका काम पहली ही बार में बिना किसी परेशानी और चक्कर काटे पूरा हो सके, इसके लिए नीचे दी गई सूची अनुसार सभी आवश्यक दस्तावेज साथ लाएं।
+      </p>
+
+      <!-- Instant Live Search Bar -->
+      <div class="max-w-xl mx-auto relative">
+        <i class="fa-solid fa-magnifying-glass absolute left-4 top-3.5 text-slate-400"></i>
+        <input 
+          type="text" 
+          id="doc-search"
+          placeholder="दस्तावेज या सेवा खोजें (उदा: जाति, जन आधार, पेंशन, राशन कार्ड, पैन...)"
+          class="w-full pl-11 pr-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 focus:outline-hidden focus:ring-2 focus:ring-amber-400 focus:bg-slate-900 text-sm backdrop-blur-md shadow-inner transition"
+          oninput="filterDocuments()"
+        >
+      </div>
+
+      <!-- Quick Tips Pill Bar -->
+      <div class="mt-4 flex flex-wrap justify-center gap-2 text-[11px] text-slate-300">
+        <span class="bg-slate-800/80 px-2.5 py-1 rounded-full border border-slate-700">
+          <i class="fa-solid fa-circle-info text-amber-400 mr-1"></i> मूल (Original) दस्तावेज साथ लाएं
+        </span>
+        <span class="bg-slate-800/80 px-2.5 py-1 rounded-full border border-slate-700">
+          <i class="fa-solid fa-mobile-screen text-emerald-400 mr-1"></i> आधार से जुड़ा मोबाइल साथ लाएं (OTP हेतु)
+        </span>
+        <span class="bg-slate-800/80 px-2.5 py-1 rounded-full border border-slate-700">
+          <i class="fa-solid fa-clock text-blue-400 mr-1"></i> समय: सुबह 9:00 से रात 9:00 बजे
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FILTER TABS ================= -->
+  <section class="bg-white border-b border-slate-200 sticky top-16 z-30 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 py-2.5">
+      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1" id="tab-container">
+        <button onclick="setTab('all')" class="doc-tab-btn active px-3.5 py-1.5 rounded-lg text-xs font-bold transition whitespace-nowrap bg-blue-600 text-white" data-category="all">
+          <i class="fa-solid fa-list-check mr-1.5"></i> सभी दस्तावेज (All)
+        </button>
+        <button onclick="setTab('rajasthan')" class="doc-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-bold transition whitespace-nowrap bg-slate-100 text-slate-700 hover:bg-slate-200" data-category="rajasthan">
+          <i class="fa-solid fa-landmark-flag mr-1.5 text-blue-600"></i> राजस्थान ई-मित्र
+        </button>
+        <button onclick="setTab('pension')" class="doc-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-bold transition whitespace-nowrap bg-slate-100 text-slate-700 hover:bg-slate-200" data-category="pension">
+          <i class="fa-solid fa-person-cane mr-1.5 text-amber-600"></i> पेंशन व सामाजिक सुरक्षा
+        </button>
+        <button onclick="setTab('identity')" class="doc-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-bold transition whitespace-nowrap bg-slate-100 text-slate-700 hover:bg-slate-200" data-category="identity">
+          <i class="fa-solid fa-id-card mr-1.5 text-emerald-600"></i> पहचान पत्र व केंद्र Govt
+        </button>
+        <button onclick="setTab('licence')" class="doc-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-bold transition whitespace-nowrap bg-slate-100 text-slate-700 hover:bg-slate-200" data-category="licence">
+          <i class="fa-solid fa-id-badge mr-1.5 text-purple-600"></i> लाइसेंस व पासपोर्ट
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MAIN DOCUMENT CARDS GRID ================= -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="documents-grid">
+
+      <!-- 1. Jan Aadhaar Card -->
+      <div class="doc-card bg-white rounded-2xl border border-slate-200 shadow-xs hover:shadow-md transition overflow-hidden flex flex-col" data-cat="rajasthan" data-keywords="जन आधार jan aadhaar card nam jodna correction rasan card">
+        <div class="relative h-44 bg-slate-100 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=700&q=80" alt="जन आधार कार्ड राजस्थान" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent flex items-end p-4">
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-extrabold bg-blue-500 text-white mb-1">राजस्थान ई-मित्र</span>
+              <h3 class="text-base font-extrabold text-white">जन आधार कार्ड (Jan Aadhaar)</h3>
+            </div>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-slate-500 mb-2 uppercase tracking-wider flex items-center gap-1.5">
+              <i class="fa-solid fa-clipboard-list text-blue-600"></i> नया बनाना / नाम जोड़ना / सुधार
+            </div>
+            <ul class="space-y-2 text-xs text-slate-700 mb-4">
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>परिवार के सभी सदस्यों के आधार कार्ड</strong> (अनिवार्य)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>मूल राशन कार्ड</strong> (परिवार सत्यापन हेतु)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>महिला मुखिया की बैंक पासबुक</strong> (खाता सक्रिय हो)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>बिजली का बिल / पानी का बिल</strong> (पते के प्रमाण हेतु)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>बच्चों का जन्म प्रमाण पत्र</strong> (यदि आधार न बना हो)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>आधार से लिंक मोबाइल नंबर</strong> (OTP सत्यापन के लिए)</span>
+              </li>
+            </ul>
+            <div class="bg-amber-50 border border-amber-200 rounded-lg p-2.5 text-[11px] text-amber-900 mb-4">
+              <strong>💡 हेमंत जी की सलाह:</strong> जन आधार में महिला ही परिवार की मुख्य मुखिया होती हैं, इसलिए उनकी बैंक डायरी साथ लाना न भूलें।
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-bold text-emerald-600"><i class="fa-solid fa-bolt"></i> तुरंत टोकन व प्रक्रिया</span>
+            <a href="https://wa.me/919829611435?text=नमस्ते%20हेमंत%20जी,%20मुझे%20जन%20आधार%20कार्ड%20सेवा%20हेतु%20जानकारी%20चाहिए।" target="_blank" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white hover:bg-blue-600 transition flex items-center gap-1">
+              <i class="fa-brands fa-whatsapp text-emerald-400"></i> व्हाट्सएप पूछताछ
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Caste Certificate -->
+      <div class="doc-card bg-white rounded-2xl border border-slate-200 shadow-xs hover:shadow-md transition overflow-hidden flex flex-col" data-cat="rajasthan" data-keywords="जाति प्रमाण पत्र caste certificate sc st obc ews mbc jati">
+        <div class="relative h-44 bg-slate-100 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=700&q=80" alt="जाति प्रमाण पत्र" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent flex items-end p-4">
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-extrabold bg-emerald-600 text-white mb-1">राजकीय प्रमाण पत्र</span>
+              <h3 class="text-base font-extrabold text-white">जाति प्रमाण पत्र (SC / ST / OBC / EWS)</h3>
+            </div>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-slate-500 mb-2 uppercase tracking-wider flex items-center gap-1.5">
+              <i class="fa-solid fa-clipboard-list text-blue-600"></i> आवेदन हेतु आवश्यक दस्तावेज
+            </div>
+            <ul class="space-y-2 text-xs text-slate-700 mb-4">
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>जन आधार कार्ड एवं आवेदक का आधार कार्ड</strong></span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>पिता का आधार कार्ड / वोटर आईडी</strong></span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>जाति के साक्ष्य हेतु:</strong> पुरानी जमाबंदी / पिता की 1997 से पूर्व की टीसी या राशन कार्ड</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>आय प्रमाण पत्र (फॉर्म):</strong> OBC व EWS आवेदकों के लिए अनिवार्य</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>2 राजपत्रित अधिकारियों (Gazetted Officers) के हस्ताक्षर</strong></span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>पासपोर्ट साइज 1 फोटो</strong> (दुकान पर तुरंत खींची जा सकती है)</span>
+              </li>
+            </ul>
+            <div class="bg-blue-50 border border-blue-200 rounded-lg p-2.5 text-[11px] text-blue-900 mb-4">
+              <strong>💡 सुविधा:</strong> जाति प्रमाण पत्र का खाली आवेदन फॉर्म हेमंत ई-मित्र की दुकान से प्राप्त कर सकते हैं।
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-bold text-slate-600"><i class="fa-solid fa-file-lines text-blue-600"></i> डिजिटल सिग्नेचर प्रति</span>
+            <a href="https://wa.me/919829611435?text=नमस्ते%20हेमंत%20जी,%20मुझे%20जाति%20प्रमाण%20पत्र%20के%20लिए%20फॉर्म%20व%20जानकारी%20चाहिए।" target="_blank" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white hover:bg-blue-600 transition flex items-center gap-1">
+              <i class="fa-brands fa-whatsapp text-emerald-400"></i> व्हाट्सएप पूछताछ
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Mool Niwas Certificate -->
+      <div class="doc-card bg-white rounded-2xl border border-slate-200 shadow-xs hover:shadow-md transition overflow-hidden flex flex-col" data-cat="rajasthan" data-keywords="मूल निवास mool niwas bonafide domicile certificate rajasthan">
+        <div class="relative h-44 bg-slate-100 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=700&q=80" alt="मूल निवास प्रमाण पत्र" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent flex items-end p-4">
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-extrabold bg-blue-600 text-white mb-1">राजकीय प्रमाण पत्र</span>
+              <h3 class="text-base font-extrabold text-white">मूल निवास प्रमाण पत्र (Bonafide Domicile)</h3>
+            </div>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-slate-500 mb-2 uppercase tracking-wider flex items-center gap-1.5">
+              <i class="fa-solid fa-clipboard-list text-blue-600"></i> आवश्यक कागजात
+            </div>
+            <ul class="space-y-2 text-xs text-slate-700 mb-4">
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>जन आधार कार्ड व आवेदक का आधार कार्ड</strong></span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>पिता का आधार कार्ड व मूल राशन कार्ड</strong></span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>10 वर्ष पुराना निवास प्रमाण:</strong> पुराना बिजली बिल / मतदाता सूची / भू-अभिलेख</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>शैक्षणिक प्रमाण पत्र:</strong> 8वीं, 10वीं या 12वीं की मार्कशीट अथवा स्कूल टीसी</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>2 जिम्मेदार व्यक्तियों (गवाहों) के हस्ताक्षर व मुहर</strong></span>
+              </li>
+            </ul>
+            <div class="bg-amber-50 border border-amber-200 rounded-lg p-2.5 text-[11px] text-amber-900 mb-4">
+              <strong>💡 ध्यान दें:</strong> विवाहित महिलाओं के मामले में पति व पिता दोनों पक्षों के निवास दस्तावेज जरूरी होते हैं।
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-bold text-slate-600"><i class="fa-solid fa-stamp text-amber-500"></i> डिजिटल सत्यापित</span>
+            <a href="https://wa.me/919829611435?text=नमस्ते%20हेमंत%20जी,%20मूल%20निवास%20के%20लिए%20कागजात%20चेक%20करवाने%20हैं।" target="_blank" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white hover:bg-blue-600 transition flex items-center gap-1">
+              <i class="fa-brands fa-whatsapp text-emerald-400"></i> व्हाट्सएप पूछताछ
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Social Security Pension -->
+      <div class="doc-card bg-white rounded-2xl border border-slate-200 shadow-xs hover:shadow-md transition overflow-hidden flex flex-col" data-cat="pension" data-keywords="पेंशन सत्यापन social security pension old age widow handicap vridhavastha">
+        <div class="relative h-44 bg-slate-100 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=700&q=80" alt="पेंशन सत्यापन" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent flex items-end p-4">
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-extrabold bg-amber-500 text-slate-950 mb-1">पेंशन व कल्याण</span>
+              <h3 class="text-base font-extrabold text-white">सामाजिक सुरक्षा पेंशन (नया व वार्षिक सत्यापन)</h3>
+            </div>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-slate-500 mb-2 uppercase tracking-wider flex items-center gap-1.5">
+              <i class="fa-solid fa-clipboard-list text-blue-600"></i> पेंशन आवेदन व वार्षिक भौतिक सत्यापन
+            </div>
+            <ul class="space-y-2 text-xs text-slate-700 mb-4">
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>जन आधार कार्ड एवं आधार कार्ड</strong> (अनिवार्य)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>बैंक खाता पासबुक</strong> (जन आधार में लिंक होना जरूरी)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>आयु प्रमाण पत्र:</strong> वोटर कार्ड / स्कूल मार्कशीट (वृद्धावस्था हेतु)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>विधवा पेंशन:</strong> पति का मृत्यु प्रमाण पत्र मूल प्रति</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>दिव्यांग पेंशन:</strong> मेडिकल बोर्ड प्रमाण पत्र (UDID 40%+ कार्ड)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-fingerprint text-amber-500 mt-0.5 shrink-0"></i>
+                <span><strong>वार्षिक सत्यापन हेतु:</strong> पेंशनर की उपस्थिति (अंगूठा या Face Auth)</span>
+              </li>
+            </ul>
+            <div class="bg-emerald-50 border border-emerald-200 rounded-lg p-2.5 text-[11px] text-emerald-900 mb-4">
+              <strong>✨ विशेष सुविधा:</strong> अंगूठा न लगने पर हमारे यहाँ <strong>फेस ऑथेंटिकेशन (चेहरे से)</strong> द्वारा तुरंत सत्यापन किया जाता है।
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-bold text-emerald-600"><i class="fa-solid fa-check-double"></i> बायोमेट्रिक / फेस</span>
+            <a href="https://wa.me/919829611435?text=नमस्ते%20हेमंत%20जी,%20मुझे%20पेंशन%20सत्यापन%20करवाना%20है।" target="_blank" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white hover:bg-blue-600 transition flex items-center gap-1">
+              <i class="fa-brands fa-whatsapp text-emerald-400"></i> व्हाट्सएप पूछताछ
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Ration Card Services -->
+      <div class="doc-card bg-white rounded-2xl border border-slate-200 shadow-xs hover:shadow-md transition overflow-hidden flex flex-col" data-cat="rajasthan" data-keywords="राशन कार्ड ration card nam jodna naya ration card surrender">
+        <div class="relative h-44 bg-slate-100 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=80" alt="राशन कार्ड सेवाएं" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent flex items-end p-4">
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-extrabold bg-blue-500 text-white mb-1">खाद्य एवं नागरिक आपूर्ति</span>
+              <h3 class="text-base font-extrabold text-white">राशन कार्ड सेवाएं (Ration Card)</h3>
+            </div>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-slate-500 mb-2 uppercase tracking-wider flex items-center gap-1.5">
+              <i class="fa-solid fa-clipboard-list text-blue-600"></i> नया राशन कार्ड / नाम जोड़ना / विभाजन
+            </div>
+            <ul class="space-y-2 text-xs text-slate-700 mb-4">
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>मूल राशन कार्ड प्रति</strong></span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>जन आधार कार्ड</strong> (अपडेटेड प्रति)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>नाम जोड़ने हेतु:</strong> नए सदस्य का आधार कार्ड व जन्म प्रमाण पत्र</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>बहु का नाम जोड़ने हेतु:</strong> विवाह प्रमाण पत्र व पीहर का नाम कटाने का प्रमाण (NOC)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>परिवार मुखिया की पासपोर्ट साइज फोटो</strong></span>
+              </li>
+            </ul>
+            <div class="bg-slate-50 border border-slate-200 rounded-lg p-2.5 text-[11px] text-slate-700 mb-4">
+              <strong>💡 सूचना:</strong> राशन कार्ड में नाम जुड़वाने के बाद जन आधार कार्ड में भी सदस्य का नाम अवश्य जुड़वाएं।
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-bold text-slate-600"><i class="fa-solid fa-file-contract text-blue-600"></i> त्वरित सबमिशन</span>
+            <a href="https://wa.me/919829611435?text=नमस्ते%20हेमंत%20जी,%20राशन%20कार्ड%20में%20नाम%20जुड़वाने%20की%20प्रक्रिया%20बताएं।" target="_blank" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white hover:bg-blue-600 transition flex items-center gap-1">
+              <i class="fa-brands fa-whatsapp text-emerald-400"></i> व्हाट्सएप पूछताछ
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. PAN Card -->
+      <div class="doc-card bg-white rounded-2xl border border-slate-200 shadow-xs hover:shadow-md transition overflow-hidden flex flex-col" data-cat="identity" data-keywords="पैन कार्ड pan card nsdl uti naya pan card correction">
+        <div class="relative h-44 bg-slate-100 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=700&q=80" alt="पैन कार्ड आवेदन" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent flex items-end p-4">
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-extrabold bg-emerald-600 text-white mb-1">आयकर विभाग (ITD)</span>
+              <h3 class="text-base font-extrabold text-white">पैन कार्ड (PAN Card - NSDL / UTI)</h3>
+            </div>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-slate-500 mb-2 uppercase tracking-wider flex items-center gap-1.5">
+              <i class="fa-solid fa-clipboard-list text-blue-600"></i> नया पैन कार्ड व संशोधन हेतु
+            </div>
+            <ul class="space-y-2 text-xs text-slate-700 mb-4">
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>आधार कार्ड मूल प्रति</strong> (जन्म तारीख व नाम सही हो)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>2 नवीनतम पासपोर्ट साइज रंगीन फोटो</strong> (सफेद बैकग्राउंड)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>आधार से लिंक मोबाइल नंबर</strong> (तत्काल ई-पैन हेतु आवश्यक)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>आवेदक के हस्ताक्षर अथवा अंगूठा निशान</strong></span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>संशोधन के मामले में:</strong> पुराना पैन कार्ड या पैन नंबर की प्रति</span>
+              </li>
+            </ul>
+            <div class="bg-emerald-50 border border-emerald-200 rounded-lg p-2.5 text-[11px] text-emerald-900 mb-4">
+              <strong>⚡ त्वरित सेवा:</strong> आधार ओटीपी होने पर 2 घंटे में ई-पैन तथा 7 से 10 दिनों में ओरिजिनल प्लास्टिक कार्ड डाक से घर पहुंचता है।
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-bold text-emerald-600"><i class="fa-solid fa-bolt"></i> 2 घंटे में ई-पैन</span>
+            <a href="https://wa.me/919829611435?text=नमस्ते%20हेमंत%20जी,%20मुझे%20नया%20पैन%20कार्ड%20बनवाना%20है।" target="_blank" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white hover:bg-blue-600 transition flex items-center gap-1">
+              <i class="fa-brands fa-whatsapp text-emerald-400"></i> व्हाट्सएप पूछताछ
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. Driving Licence & Sarathi -->
+      <div class="doc-card bg-white rounded-2xl border border-slate-200 shadow-xs hover:shadow-md transition overflow-hidden flex flex-col" data-cat="licence" data-keywords="ड्राइविंग लाइसेंस driving licence sarathi parivahan learning licence dl">
+        <div class="relative h-44 bg-slate-100 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=700&q=80" alt="ड्राइविंग लाइसेंस" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent flex items-end p-4">
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-extrabold bg-purple-600 text-white mb-1">परिवहन सेवा (Sarathi)</span>
+              <h3 class="text-base font-extrabold text-white">ड्राइविंग लाइसेंस (लर्निंग व परमानेंट DL)</h3>
+            </div>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-slate-500 mb-2 uppercase tracking-wider flex items-center gap-1.5">
+              <i class="fa-solid fa-clipboard-list text-blue-600"></i> परिवहन विभाग आवश्यक सूची
+            </div>
+            <ul class="space-y-2 text-xs text-slate-700 mb-4">
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>आधार कार्ड मूल प्रति</strong> (मोबाइल नंबर लिंक होना चाहिए)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>10वीं की अंकतालिका (मार्कशीट)</strong> (जन्म तिथि सत्यापन हेतु)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>ब्लड ग्रुप रिपोर्ट</strong> (रक्त समूह की जानकारी)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>पासपोर्ट साइज फोटो व डिजिटल हस्ताक्षर</strong></span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>परमानेंट DL हेतु:</strong> वैध लर्निंग लाइसेंस (1 माह पुराना)</span>
+              </li>
+            </ul>
+            <div class="bg-purple-50 border border-purple-200 rounded-lg p-2.5 text-[11px] text-purple-900 mb-4">
+              <strong>💡 ऑनलाइन टेस्ट:</strong> हमारे यहाँ लर्निंग लाइसेंस के ऑनलाइन टेस्ट की पूरी तैयारी व स्लॉट बुकिंग कराई जाती है।
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-bold text-purple-600"><i class="fa-solid fa-car"></i> स्लॉट बुकिंग सुविधा</span>
+            <a href="https://wa.me/919829611435?text=नमस्ते%20हेमंत%20जी,%20ड्राइविंग%20लाइसेंस%20आवेदन%20हेतु%20जानकारी%20चाहिए।" target="_blank" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white hover:bg-blue-600 transition flex items-center gap-1">
+              <i class="fa-brands fa-whatsapp text-emerald-400"></i> व्हाट्सएप पूछताछ
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8. Passport Seva -->
+      <div class="doc-card bg-white rounded-2xl border border-slate-200 shadow-xs hover:shadow-md transition overflow-hidden flex flex-col" data-cat="licence" data-keywords="पासपोर्ट सेवा passport seva kendra appointment non ecr">
+        <div class="relative h-44 bg-slate-100 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1544717302-de2939b7ef71?auto=format&fit=crop&w=700&q=80" alt="पासपोर्ट सेवा केंद्र" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent flex items-end p-4">
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-extrabold bg-blue-700 text-white mb-1">विदेश मंत्रालय (MEA)</span>
+              <h3 class="text-base font-extrabold text-white">पासपोर्ट सेवा (New Passport &amp; Renewal)</h3>
+            </div>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-slate-500 mb-2 uppercase tracking-wider flex items-center gap-1.5">
+              <i class="fa-solid fa-clipboard-list text-blue-600"></i> आवश्यक ओरिजिनल दस्तावेज
+            </div>
+            <ul class="space-y-2 text-xs text-slate-700 mb-4">
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>आधार कार्ड मूल प्रति</strong> (नाम, पिता का नाम व पता सही हो)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>10वीं / 12वीं बोर्ड मूल मार्कशीट</strong> (Non-ECR श्रेणी हेतु अनिवार्य)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>पैन कार्ड एवं वोटर आईडी कार्ड</strong></span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>बैंक पासबुक</strong> (1 वर्ष का नियमित लेन-देन और बैंक मुहर सहित)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>सक्रिय मोबाइल नंबर एवं ईमेल आईडी</strong></span>
+              </li>
+            </ul>
+            <div class="bg-blue-50 border border-blue-200 rounded-lg p-2.5 text-[11px] text-blue-900 mb-4">
+              <strong>🌐 अपॉइंटमेंट:</strong> हेमंत ई-मित्र पर तत्काल और नॉर्मल दोनों श्रेणियों की स्लॉट बुकिंग की जाती है।
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-bold text-slate-600"><i class="fa-solid fa-plane-departure text-blue-600"></i> PSK स्लॉट बुकिंग</span>
+            <a href="https://wa.me/919829611435?text=नमस्ते%20हेमंत%20जी,%20पासपोर्ट%20आवेदन%20व%20अपॉइंटमेंट%20हेतु%20मदद%20चाहिए।" target="_blank" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white hover:bg-blue-600 transition flex items-center gap-1">
+              <i class="fa-brands fa-whatsapp text-emerald-400"></i> व्हाट्सएप पूछताछ
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9. EPFO / PF Claim -->
+      <div class="doc-card bg-white rounded-2xl border border-slate-200 shadow-xs hover:shadow-md transition overflow-hidden flex flex-col" data-cat="identity" data-keywords="पीएफ epfo pf claim withdrawal advance uan passbook check">
+        <div class="relative h-44 bg-slate-100 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=700&q=80" alt="पीएफ निकासी व क्लेम" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent flex items-end p-4">
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-extrabold bg-emerald-600 text-white mb-1">श्रम एवं रोजगार मंत्रालय</span>
+              <h3 class="text-base font-extrabold text-white">EPFO (PF एडवांस व फुल निकासी क्लेम)</h3>
+            </div>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-slate-500 mb-2 uppercase tracking-wider flex items-center gap-1.5">
+              <i class="fa-solid fa-clipboard-list text-blue-600"></i> ऑनलाइन क्लेम हेतु आवश्यक
+            </div>
+            <ul class="space-y-2 text-xs text-slate-700 mb-4">
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>UAN नंबर एवं पासवर्ड</strong> (पासवर्ड भूलने पर रिसेट सुविधा उपलब्ध)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>आधार कार्ड मूल प्रति</strong> (UAN में लिंक होना चाहिए)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>पैन कार्ड प्रति</strong> (TDS कटौती से बचने हेतु)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>बैंक कैंसिल्ड चेक अथवा पासबुक प्रति</strong> (नाम व खाता संख्या स्पष्ट हो)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5 shrink-0"></i>
+                <span><strong>आधार से लिंक मोबाइल नंबर</strong> (OTP सत्यापन हेतु)</span>
+              </li>
+            </ul>
+            <div class="bg-emerald-50 border border-emerald-200 rounded-lg p-2.5 text-[11px] text-emerald-900 mb-4">
+              <strong>💼 सुविधा:</strong> फॉर्म 19, 10C, 31 (एडवांस) क्लेम एवं पासबुक बैलेंस चेक तुरंत किया जाता है।
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-bold text-emerald-600"><i class="fa-solid fa-money-bill-transfer"></i> 7-10 दिन में बैंक खाते में</span>
+            <a href="https://wa.me/919829611435?text=नमस्ते%20हेमंत%20जी,%20मुझे%20पीएफ%20का%20पैसा%20निकालना%20है।" target="_blank" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white hover:bg-blue-600 transition flex items-center gap-1">
+              <i class="fa-brands fa-whatsapp text-emerald-400"></i> व्हाट्सएप पूछताछ
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Empty State for Search -->
+    <div id="no-results" class="hidden text-center py-16">
+      <div class="w-16 h-16 mx-auto rounded-full bg-slate-100 flex items-center justify-center text-slate-400 text-2xl mb-3">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+      <h3 class="text-base font-bold text-slate-800 mb-1">कोई दस्तावेज नहीं मिला</h3>
+      <p class="text-xs text-slate-500 mb-4">कृपया अन्य कीवर्ड खोजें या सीधे हेमंत जी से व्हाट्सएप पर संपर्क करें।</p>
+      <a href="https://wa.me/919829611435" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-bold">
+        <i class="fa-brands fa-whatsapp"></i> सीधे व्हाट्सएप पर पूछें
+      </a>
+    </div>
+
+  </main>
+
+  <!-- ================= HELPFUL GUIDE BANNER ================= -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+    <div class="bg-gradient-to-r from-blue-900 to-indigo-900 text-white rounded-3xl p-6 sm:p-8 relative overflow-hidden shadow-lg">
+      <div class="max-w-2xl relative z-10">
+        <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-amber-400 text-slate-950 mb-3">
+          <i class="fa-solid fa-circle-question mr-1"></i> क्या आपको किसी अन्य दस्तावेज की जानकारी चाहिए?
+        </span>
+        <h3 class="text-xl sm:text-2xl font-extrabold mb-2">
+          किसी भी सरकारी योजना या सेवा की जानकारी के लिए हेमंत जी से सीधे बात करें
+        </h3>
+        <p class="text-xs sm:text-sm text-blue-100 mb-6">
+          अगर आपको किसी विशेष प्रमाण पत्र या सरकारी स्कीम के नियमों में कोई शंका है, तो बिना संकोच हमें कॉल या व्हाट्सएप करें। हम आपको पूरी लिस्ट तुरंत भेज देंगे।
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="tel:9829611435" class="px-5 py-2.5 rounded-xl bg-white text-slate-900 font-bold text-xs sm:text-sm hover:bg-amber-400 transition flex items-center gap-2">
+            <i class="fa-solid fa-phone text-blue-600"></i> कॉल करें: 9829611435
+          </a>
+          <a href="https://wa.me/919829611435?text=नमस्ते%20हेमंत%20जी,%20मुझे%20दस्तावेज%20लिस्ट%20चाहिए।" target="_blank" class="px-5 py-2.5 rounded-xl bg-emerald-600 text-white font-bold text-xs sm:text-sm hover:bg-emerald-500 transition flex items-center gap-2">
+            <i class="fa-brands fa-whatsapp"></i> व्हाट्सएप पर लिस्ट मंगवाएं
+          </a>
+        </div>
+      </div>
+      <div class="hidden lg:block absolute -right-6 -bottom-8 opacity-20 text-white text-9xl pointer-events-none">
+        <i class="fa-solid fa-folder-closed"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-slate-950 text-slate-400 text-xs py-10 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 border-b border-slate-800 pb-6">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-amber-500 text-slate-950 font-black flex items-center justify-center text-lg">H</div>
+          <div>
+            <span class="font-bold text-white text-base">हेमंत ई-मित्र एवं मोबाइल स्टोर</span>
+            <p class="text-[11px] text-slate-500">राजस्थान सरकार अधिकृत कियोस्क • संचालक: हेमंत जी</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 text-xs font-semibold">
+          <a href="index.html" class="hover:text-white">होम</a>
+          <a href="services.html" class="hover:text-white">सेवाएं</a>
+          <a href="forms.html" class="hover:text-white">फॉर्म्स</a>
+          <a href="documents.html" class="hover:text-white font-bold text-blue-400">कागजात</a>
+          <a href="about.html" class="hover:text-white">परिचय</a>
+          <a href="contact.html" class="hover:text-white">संपर्क</a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-xs border-b border-slate-800 pb-6">
+        <div>
+          <h4 class="text-white font-bold text-sm mb-2">हेमंत ई-मित्र एवं मोबाइल</h4>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            राजस्थान सरकार द्वारा अधिकृत ई-मित्र कियोस्क। विश्वसनीयता एवं त्वरित सेवा हमारा संकल्प है।
+          </p>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-sm mb-2">दुकान का सटीक पता</h4>
+          <p class="text-slate-300">70/13, गुलाब बाड़ी, मेयो कॉलेज गेट के पास, अजमेर (राज.) 305007</p>
+          <a href="https://share.google/nCwB6sUEXRJrtbm10" target="_blank" class="inline-flex items-center gap-1.5 text-amber-400 hover:underline mt-2 font-bold">
+            <i class="fa-solid fa-map-location-dot"></i> Google Maps लोकेशन
+          </a>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-sm mb-2">दुकान समय (Timings)</h4>
+          <p class="text-slate-300">सोमवार से रविवार: <strong>9:00 AM - 9:00 PM</strong></p>
+          <p class="text-emerald-400 mt-1 font-semibold">सातों दिन खुली रहती है</p>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-sm mb-2">सीधा संपर्क</h4>
+          <p class="text-slate-300">संचालक: हेमंत जी</p>
+          <p class="text-slate-300 mt-1"><i class="fa-solid fa-phone text-amber-400 mr-1"></i> +91 9829611435</p>
+          <p class="text-slate-300 mt-1"><i class="fa-solid fa-envelope text-amber-400 mr-1"></i> hkpemitra@gmail.com</p>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-slate-500">
+        <p>&copy; 2026 हेमंत ई-मित्र एवं मोबाइल स्टोर (70/13 गुलाब बाड़ी, अजमेर)। सर्वाधिकार सुरक्षित।</p>
+        <p>हेल्पलाइन: +91 9829611435 | hkpemitra@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MOBILE BOTTOM FLOATING BAR ================= -->
+  <div class="fixed bottom-0 inset-x-0 bg-white/95 backdrop-blur-md border-t border-slate-200 py-2 px-4 flex items-center justify-around z-50 md:hidden shadow-lg">
+    <a href="index.html" class="flex flex-col items-center text-slate-600 hover:text-blue-600">
+      <i class="fa-solid fa-house text-base"></i>
+      <span class="text-[10px] font-bold mt-0.5">होम</span>
+    </a>
+    <a href="services.html" class="flex flex-col items-center text-slate-600 hover:text-blue-600">
+      <i class="fa-solid fa-shapes text-base"></i>
+      <span class="text-[10px] font-bold mt-0.5">सेवाएं</span>
+    </a>
+    <a href="documents.html" class="flex flex-col items-center text-blue-600">
+      <i class="fa-solid fa-clipboard-check text-base"></i>
+      <span class="text-[10px] font-bold mt-0.5">कागजात</span>
+    </a>
+    <a href="about.html" class="flex flex-col items-center text-slate-600 hover:text-blue-600">
+      <i class="fa-solid fa-user-tie text-base"></i>
+      <span class="text-[10px] font-bold mt-0.5">परिचय</span>
+    </a>
+    <a href="https://wa.me/919829611435" target="_blank" class="flex flex-col items-center text-emerald-600 font-bold">
+      <i class="fa-brands fa-whatsapp text-lg"></i>
+      <span class="text-[10px] font-bold mt-0.5">व्हाट्सएप</span>
+    </a>
+  </div>
+
+  <!-- Document Filter JavaScript -->
+  <script>
+    // Tab filtering
+    function setTab(cat) {
+      const buttons = document.querySelectorAll('.doc-tab-btn');
+      buttons.forEach(btn => {
+        if(btn.dataset.category === cat) {
+          btn.className = 'doc-tab-btn active px-3.5 py-1.5 rounded-lg text-xs font-bold transition whitespace-nowrap bg-blue-600 text-white';
+        } else {
+          btn.className = 'doc-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-bold transition whitespace-nowrap bg-slate-100 text-slate-700 hover:bg-slate-200';
+        }
+      });
+
+      const cards = document.querySelectorAll('.doc-card');
+      let visibleCount = 0;
+      cards.forEach(card => {
+        if (cat === 'all' || card.dataset.cat === cat) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      const noRes = document.getElementById('no-results');
+      if (visibleCount === 0) {
+        noRes.classList.remove('hidden');
+      } else {
+        noRes.classList.add('hidden');
+      }
+    }
+
+    // Search filtering
+    function filterDocuments() {
+      const query = document.getElementById('doc-search').value.toLowerCase().trim();
+      const cards = document.querySelectorAll('.doc-card');
+      let visibleCount = 0;
+
+      cards.forEach(card => {
+        const text = (card.innerText + ' ' + (card.dataset.keywords || '')).toLowerCase();
+        if (text.includes(query)) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      const noRes = document.getElementById('no-results');
+      if (visibleCount === 0) {
+        noRes.classList.remove('hidden');
+      } else {
+        noRes.classList.add('hidden');
+      }
+    }
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+  </script>
+</body>
+</html>

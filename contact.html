@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>संपर्क एवं पता (Contact Us) | संचालक हेमंत जी | Hemant E-Mitra &amp; Mobile</title>
+  <meta name="description" content="हेमंत ई-मित्र एवं मोबाइल स्टोर (70/13 गुलाब बाड़ी, अजमेर) से संपर्क करें। फोन: 9829611435, ईमेल: hkpemitra@gmail.com, दुकान खुलने का समय: सुबह 9:00 से रात 9:00 बजे (सातों दिन खुली)।">
+  <meta name="theme-color" content="#0f172a">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='25' fill='%230f172a'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-size='50' fill='%23f59e0b' font-weight='bold'>H</text></svg>">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0f7ff',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              900: '#0f172a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-500 selection:text-slate-950 pb-16 md:pb-0">
+
+  <!-- ================= SLIM COMPACT TOP BAR ================= -->
+  <div class="bg-slate-950 text-slate-300 text-xs py-1.5 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1.5">
+      <div class="flex items-center gap-2 flex-wrap justify-center sm:justify-start">
+        <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-400">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>दुकान खुली है (9:00 AM - 9:00 PM)</span>
+        </span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span class="text-slate-300 font-medium text-[11px] flex items-center gap-1">
+          <i class="fa-solid fa-location-dot text-amber-400"></i> 70/13, गुलाब बाड़ी, अजमेर
+        </span>
+      </div>
+
+      <div class="flex items-center gap-3 text-xs">
+        <a href="tel:9829611435" class="hover:text-amber-400 transition font-bold text-slate-200 flex items-center gap-1">
+          <i class="fa-solid fa-phone text-amber-400"></i> +91 9829611435
+        </a>
+        <span class="text-slate-700">|</span>
+        <!-- Language Switcher Pill -->
+        <div class="flex items-center bg-slate-900 rounded-lg p-0.5 border border-slate-700 text-[11px] font-bold">
+          <span class="px-2 py-0.5 rounded bg-blue-600 text-white shadow-xs">🇮🇳 हिंदी</span>
+          <a href="en.html" class="px-2 py-0.5 rounded text-slate-400 hover:text-white transition">🇬🇧 English</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SLIM NAVBAR ================= -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between nav-compact">
+        
+        <!-- Brand -->
+        <a href="index.html" class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-slate-950 text-amber-400 flex items-center justify-center font-black text-lg">H</div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-extrabold text-base sm:text-lg text-slate-900 leading-none">हेमंत <span class="text-blue-600">ई-मित्र</span></span>
+              <span class="text-[10px] font-bold bg-amber-100 text-amber-800 px-1.5 py-0.2 rounded">&amp; मोबाइल</span>
+            </div>
+            <p class="text-[10px] text-slate-500 font-medium leading-tight">ऑनलाइन सरकारी सेवाएं &amp; मोबाइल केंद्र</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-5 text-sm font-bold text-slate-700">
+          <a href="index.html" class="nav-link-item hover:text-blue-600">होम</a>
+          <a href="services.html" class="nav-link-item hover:text-blue-600">सभी सेवाएं</a>
+          <a href="forms.html" class="nav-link-item hover:text-blue-600 flex items-center gap-1.5">
+            <span>ई-मित्र फॉर्म</span>
+            <span class="px-1.5 py-0.2 text-[10px] bg-red-600 text-white rounded-full font-black animate-pulse">75+</span>
+          </a>
+          <a href="documents.html" class="nav-link-item hover:text-blue-600">कागजात चेकलिस्ट</a>
+          <a href="about.html" class="nav-link-item hover:text-blue-600">हमारे बारे में (Owner)</a>
+          <a href="contact.html" class="nav-link-item active">संपर्क व पता</a>
+        </nav>
+
+        <!-- CTAs -->
+        <div class="hidden sm:flex items-center gap-2.5">
+          <a href="tel:9829611435" class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 transition">
+            <i class="fa-solid fa-phone text-blue-600 mr-1"></i> 9829611435
+          </a>
+          <a href="https://wa.me/919829611435" target="_blank" class="px-3.5 py-1.5 rounded-lg text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-500 transition">
+            <i class="fa-brands fa-whatsapp text-sm mr-1"></i> व्हाट्सएप
+          </a>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100">
+          <i class="fa-solid fa-bars text-lg" id="menu-icon"></i>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="index.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-slate-700 hover:bg-slate-50">
+        <i class="fa-solid fa-house text-blue-600 w-5"></i> होम
+      </a>
+      <a href="services.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-slate-700 hover:bg-slate-50">
+        <i class="fa-solid fa-shapes text-blue-600 w-5"></i> सभी सेवाएं
+      </a>
+      <a href="forms.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-slate-700 hover:bg-slate-50 flex items-center justify-between">
+        <span class="flex items-center gap-2"><i class="fa-solid fa-file-pdf text-red-600 w-5"></i> ई-मित्र फॉर्म डाउनलोड</span>
+        <span class="px-2 py-0.5 text-[10px] bg-red-600 text-white rounded-full font-bold">75+ PDF</span>
+      </a>
+      <a href="documents.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-slate-700 hover:bg-slate-50">
+        <i class="fa-solid fa-clipboard-check text-blue-600 w-5"></i> जरूरी दस्तावेज सूची
+      </a>
+      <a href="about.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-slate-700 hover:bg-slate-50">
+        <i class="fa-solid fa-user-tie text-blue-600 w-5"></i> हमारे बारे में (Owner)
+      </a>
+      <a href="contact.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-blue-600 bg-blue-50">
+        <i class="fa-solid fa-location-dot text-blue-600 w-5"></i> संपर्क व पता
+      </a>
+      <div class="pt-2 border-t border-slate-100 flex gap-2">
+        <a href="tel:9829611435" class="flex-1 py-2 text-center rounded-lg text-xs font-bold bg-slate-900 text-white">कॉल करें</a>
+        <a href="https://wa.me/919829611435" target="_blank" class="flex-1 py-2 text-center rounded-lg text-xs font-bold bg-emerald-600 text-white">व्हाट्सएप</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-white py-12 px-4 border-b border-slate-800">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-400 text-xs font-bold mb-4">
+        <i class="fa-solid fa-headset"></i> त्वरित सहायता व सीधा संपर्क
+      </div>
+      <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-3">
+        हमसे <span class="text-amber-400">संपर्क करें</span> एवं दुकान का पता
+      </h1>
+      <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto">
+        किसी भी सरकारी फॉर्म, ऑनलाइन दस्तावेज, कीपैड मोबाइल अथवा मोबाइल एक्सेसरीज की जानकारी के लिए सीधे हेमंत जी से संपर्क करें।
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT CARDS & INTERACTIVE FORM ================= -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+      <!-- Left Column: Contact Cards & Info (5 Cols) -->
+      <div class="lg:col-span-5 space-y-6">
+
+        <!-- Store Owner Profile Mini Card -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
+          <div class="flex items-center gap-4 mb-4">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-slate-950 text-2xl font-black shadow-md">
+              ह
+            </div>
+            <div>
+              <div class="inline-block px-2 py-0.5 rounded text-[10px] font-extrabold bg-blue-100 text-blue-800">
+                संचालक एवं मुख्य सेवा प्रदाता
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-900 mt-0.5">हेमंत जी (Hemant Ji)</h3>
+              <p class="text-xs text-slate-500 font-medium">10+ वर्षों का अनुभव • सरकारी सेवा विशेषज्ञ</p>
+            </div>
+          </div>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            "हमारा ध्येय हर नागरिक को बिना किसी परेशानी, पारदर्शी तरीके और उचित मार्गदर्शन के साथ सही सरकारी सेवाएं व प्रामाणिक मोबाइल सामग्री उपलब्ध कराना है।"
+          </p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
+            <span class="text-emerald-600"><i class="fa-solid fa-circle-check"></i> अधिकृत ई-मित्र कियोस्क</span>
+            <a href="about.html" class="text-blue-600 hover:underline">विस्तृत परिचय पढ़ें →</a>
+          </div>
+        </div>
+
+        <!-- Phone & Mobile -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs flex items-start gap-4">
+          <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-lg shrink-0">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <div class="flex-1">
+            <h4 class="text-xs font-bold text-slate-500 uppercase">सीधा फोन नंबर</h4>
+            <a href="tel:9829611435" class="text-base sm:text-lg font-extrabold text-slate-900 hover:text-blue-600 transition block mt-0.5">
+              +91 9829611435
+            </a>
+            <p class="text-[11px] text-slate-500 mt-0.5">कॉल करके किसी भी दस्तावेज की पूछताछ करें</p>
+            <a href="tel:9829611435" class="inline-flex items-center gap-1.5 mt-2.5 text-xs font-bold text-white bg-slate-900 hover:bg-blue-600 px-3.5 py-1.5 rounded-lg transition">
+              <i class="fa-solid fa-phone"></i> तुरंत कॉल लगाएं
+            </a>
+          </div>
+        </div>
+
+        <!-- WhatsApp Support -->
+        <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-5 shadow-xs flex items-start gap-4">
+          <div class="w-11 h-11 rounded-xl bg-emerald-500 text-white flex items-center justify-center text-xl shrink-0 shadow-xs">
+            <i class="fa-brands fa-whatsapp"></i>
+          </div>
+          <div class="flex-1">
+            <h4 class="text-xs font-bold text-emerald-800 uppercase">व्हाट्सएप सपोर्ट</h4>
+            <div class="text-base sm:text-lg font-extrabold text-slate-900 mt-0.5">
+              +91 9829611435
+            </div>
+            <p class="text-[11px] text-slate-600 mt-0.5">दस्तावेज की फोटो भेजें या पीडीएफ चेकलिस्ट मंगवाएं</p>
+            <a href="https://wa.me/919829611435?text=नमस्ते%20हेमंत%20जी,%20मुझे%20ई-मित्र%20सेवा%20हेतु%20जानकारी%20चाहिए।" target="_blank" class="inline-flex items-center gap-1.5 mt-2.5 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-500 px-3.5 py-1.5 rounded-lg transition">
+              <i class="fa-brands fa-whatsapp text-sm"></i> चैट शुरू करें
+            </a>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs flex items-start gap-4">
+          <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-lg shrink-0">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <div class="flex-1">
+            <h4 class="text-xs font-bold text-slate-500 uppercase">आधिकारिक ईमेल</h4>
+            <a href="mailto:hkpemitra@gmail.com" class="text-sm sm:text-base font-extrabold text-slate-900 hover:text-amber-600 transition block mt-0.5 break-all">
+              hkpemitra@gmail.com
+            </a>
+            <p class="text-[11px] text-slate-500 mt-0.5">दस्तावेज व आधिकारिक पत्राचार हेतु</p>
+          </div>
+        </div>
+
+        <!-- Shop Address & Location -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-9 h-9 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center text-base">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <h4 class="text-sm font-extrabold text-slate-900">दुकान का सटीक पता</h4>
+              <p class="text-[11px] text-slate-500">गुलाब बाड़ी, अजमेर</p>
+            </div>
+          </div>
+          <p class="text-xs text-slate-700 font-semibold leading-relaxed">
+            70/13, गुलाब बाड़ी, मेयो कॉलेज गेट के पास, अजमेर (राजस्थान) - 305007
+          </p>
+          <div class="mt-3 pt-3 border-t border-slate-100 flex items-center gap-2">
+            <a href="https://share.google/nCwB6sUEXRJrtbm10" target="_blank" class="flex-1 py-2 px-3 rounded-lg bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs text-center transition flex items-center justify-center gap-1.5 shadow-xs">
+              <i class="fa-solid fa-diamond-turn-right"></i>
+              <span>Google Maps पर देखें</span>
+            </a>
+            <a href="https://www.justdial.com/Ajmer/Patharia-Communication-Gulab-Bari/9999PX145-X145-140415222638-N6G6_BZDET" target="_blank" class="p-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition flex items-center justify-center" title="Justdial Listing">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Shop Timings -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-9 h-9 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center text-base">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <div>
+              <h4 class="text-sm font-extrabold text-slate-900">दुकान खुलने का समय</h4>
+              <p class="text-[11px] text-slate-500">सभी 7 दिन आपकी सेवा में उपस्थित</p>
+            </div>
+          </div>
+          <div class="space-y-1.5 text-xs">
+            <div class="flex justify-between py-1 border-b border-slate-100">
+              <span class="text-slate-600">सोमवार से शनिवार:</span>
+              <span class="font-bold text-slate-900">9:00 AM - 9:00 PM</span>
+            </div>
+            <div class="flex justify-between py-1 border-b border-slate-100">
+              <span class="text-slate-600">रविवार (Sunday):</span>
+              <span class="font-bold text-emerald-600">9:00 AM - 9:00 PM (खुली है)</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Interactive WhatsApp Message Generator & Directions (7 Cols) -->
+      <div class="lg:col-span-7 space-y-6">
+
+        <!-- WhatsApp Quick Form Card -->
+        <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-xs">
+          <div class="border-b border-slate-100 pb-4 mb-6">
+            <span class="inline-block px-3 py-1 rounded-full text-[11px] font-extrabold bg-blue-50 text-blue-700 mb-2">
+              <i class="fa-solid fa-paper-plane mr-1"></i> त्वरित पूछताछ फॉर्म
+            </span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">
+              हेमंत जी को व्हाट्सएप संदेश भेजें
+            </h2>
+            <p class="text-xs text-slate-500 mt-1">
+              नीचे अपना विवरण चुनें और बटन दबाएं, आपका संदेश तुरंत व्हाट्सएप पर तैयार हो जाएगा।
+            </p>
+          </div>
+
+          <form id="contact-form" onsubmit="sendToWhatsApp(event)" class="space-y-4">
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">आपका नाम *</label>
+                <input 
+                  type="text" 
+                  id="user-name" 
+                  required 
+                  placeholder="उदा: रमेश कुमार"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-hidden focus:ring-2 focus:ring-blue-600 focus:border-transparent transition"
+                >
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">मोबाइल नंबर (वैकल्पिक)</label>
+                <input 
+                  type="tel" 
+                  id="user-phone" 
+                  placeholder="उदा: 98XXXXXXXX"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-hidden focus:ring-2 focus:ring-blue-600 focus:border-transparent transition"
+                >
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">सेवा अथवा उत्पाद चुनें *</label>
+              <select 
+                id="service-select" 
+                required 
+                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-hidden focus:ring-2 focus:ring-blue-600 focus:border-transparent transition bg-white"
+              >
+                <option value="" disabled selected>-- सेवा का चयन करें --</option>
+                <optgroup label="राजस्थान ई-मित्र सेवाएं">
+                  <option value="जन आधार कार्ड (नया/नाम जोड़ना/संशोधन)">जन आधार कार्ड (नया/नाम जोड़ना/सुधार)</option>
+                  <option value="जाति प्रमाण पत्र (SC/ST/OBC/EWS)">जाति प्रमाण पत्र (SC/ST/OBC/EWS)</option>
+                  <option value="मूल निवास प्रमाण पत्र">मूल निवास प्रमाण पत्र</option>
+                  <option value="पेंशन वार्षिक भौतिक सत्यापन">पेंशन वार्षिक भौतिक सत्यापन</option>
+                  <option value="राशन कार्ड संशोधन या नया आवेदन">राशन कार्ड संशोधन या नया आवेदन</option>
+                  <option value="जमाबंदी व भू-नक्शा प्रति">जमाबंदी व भू-नक्शा प्रति</option>
+                  <option value="बिजली/पानी बिल भुगतान">बिजली/पानी बिल भुगतान</option>
+                </optgroup>
+                <optgroup label="मोबाइल व ओरिजिनल एक्सेसरीज">
+                  <option value="कीपैड मोबाइल (itel, Jio, Nokia, Micromax)">कीपैड मोबाइल (itel, Jio, Nokia)</option>
+                  <option value="फास्ट चार्जर व केबल">फास्ट मोबाइल चार्जर व ओरिजिनल केबल</option>
+                  <option value="ईयरफोन / नेकबैंड / ईयरबड्स">ईयरफोन / नेकबैंड / TWS ईयरबड्स</option>
+                  <option value="11D/21D टेम्पर्ड ग्लास व बैक कवर">11D/21D टेम्पर्ड ग्लास व बैक कवर</option>
+                  <option value="मेमोरी कार्ड / पेनड्राइव / OTG">मेमोरी कार्ड / पेनड्राइव / OTG</option>
+                  <option value="मोबाइल या DTH रिचार्ज">मोबाइल या DTH रिचार्ज</option>
+                </optgroup>
+                <optgroup label="पहचान पत्र, वित्तीय व बैंकिंग">
+                  <option value="पैन कार्ड (नया या सुधार)">पैन कार्ड (नया या सुधार)</option>
+                  <option value="आधार PVC कार्ड ऑर्डर">आधार PVC ओरिजिनल कार्ड ऑर्डर</option>
+                  <option value="ड्राइविंग लाइसेंस (लर्निंग/परमानेंट)">ड्राइविंग लाइसेंस (लर्निंग/परमानेंट)</option>
+                  <option value="पासपोर्ट ऑनलाइन आवेदन">पासपोर्ट ऑनलाइन आवेदन</option>
+                  <option value="EPFO / पीएफ निकासी व क्लेम">EPFO / पीएफ निकासी व क्लेम</option>
+                  <option value="मनी ट्रांसफर / AEPS कैश निकासी">मनी ट्रांसफर / AEPS अंगूठे से कैश निकासी</option>
+                  <option value="रेलवे (IRCTC) या बस टिकट">रेलवे (IRCTC) या बस टिकट</option>
+                  <option value="पासपोर्ट साइज फोटो / लेमिनेशन / स्कैन">पासपोर्ट साइज फोटो / लेमिनेशन / टाइपिंग</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">संदेश अथवा अतिरिक्त विवरण</label>
+              <textarea 
+                id="user-message" 
+                rows="3" 
+                placeholder="उदा: मेरे पास पुराने दस्तावेज हैं, क्या मुझे नए की आवश्यकता पड़ेगी? कृपया मार्गदर्शन करें।"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-hidden focus:ring-2 focus:ring-blue-600 focus:border-transparent transition"
+              ></textarea>
+            </div>
+
+            <button 
+              type="submit" 
+              class="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm transition flex items-center justify-center gap-2 shadow-sm"
+            >
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span>व्हाट्सएप पर तुरंत भेजें (Send to WhatsApp)</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Store Location & Helpful Visit Tips -->
+        <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-xs">
+          <div class="flex items-start gap-4 mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-map-location-dot"></i>
+            </div>
+            <div>
+              <h3 class="text-base font-extrabold text-slate-900">दुकान पर आने वाले ग्राहकों के लिए जरूरी टिप्स</h3>
+              <p class="text-xs text-slate-500">ताकि आपका काम एक ही फेरे में शत-प्रतिशत पूरा हो जाए</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-700 mt-4">
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-emerald-500 mt-0.5"></i>
+              <span>सभी संबंधित <strong>मूल (Original) दस्तावेज</strong> साथ लाएं ताकि स्पष्ट स्कैन हो सके।</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-start gap-2.5">
+              <i class="fa-solid fa-mobile-screen text-blue-500 mt-0.5"></i>
+              <span>आधार कार्ड से जुड़ा हुआ <strong>मोबाइल फोन साथ लाएं</strong> ताकि OTP तुरंत दिया जा सके।</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-start gap-2.5">
+              <i class="fa-solid fa-fingerprint text-amber-500 mt-0.5"></i>
+              <span>पेंशन व बायोमेट्रिक सेवाओं हेतु <strong>व्यक्ति स्वयं उपस्थित</strong> रहें।</span>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-start gap-2.5">
+              <i class="fa-solid fa-money-bill-wave text-emerald-500 mt-0.5"></i>
+              <span>ऑनलाइन पेमेंट (UPI/PhonePe/GPay) एवं कैश दोनों सुविधाएं उपलब्ध हैं।</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Store Real Photos & Direct Maps Card Section -->
+    <div class="mt-12 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-xs">
+      <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
+        <div>
+          <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 uppercase">
+            <i class="fa-solid fa-camera mr-1"></i> दुकान की वास्तविक तस्वीरें (Real Photos)
+          </span>
+          <h3 class="text-xl font-black text-slate-900 mt-2">
+            पथारिया कम्युनिकेशन (हेमंत ई-मित्र एवं मोबाइल) - गुलाब बाड़ी, अजमेर
+          </h3>
+          <p class="text-xs text-slate-500 mt-0.5">
+            पता: 70/13, गुलाब बाड़ी, मेयो कॉलेज गेट के पास, अजमेर • समय: सुबह 9:00 AM से रात 9:00 PM
+          </p>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <a href="https://share.google/nCwB6sUEXRJrtbm10" target="_blank" class="px-4 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs transition flex items-center gap-2 shadow-xs">
+            <i class="fa-solid fa-diamond-turn-right"></i>
+            <span>Google Maps पर रास्ता देखें</span>
+          </a>
+          <a href="https://www.justdial.com/Ajmer/Patharia-Communication-Gulab-Bari/9999PX145-X145-140415222638-N6G6_BZDET" target="_blank" class="px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs transition flex items-center gap-1.5">
+            <i class="fa-solid fa-arrow-up-right-from-square text-amber-600"></i>
+            <span>Justdial लिस्टिंग</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-xs">
+          <img src="images/shop-front-signboard.jpg" alt="दुकान का मुख्य बोर्ड" class="w-full h-44 object-cover">
+          <div class="p-2.5 bg-slate-50 text-[11px] font-bold text-slate-700">मुख्य साइनबोर्ड (पथारिया कम्युनिकेशन)</div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-xs">
+          <img src="images/shop-counter.jpg" alt="सर्विस काउंटर" class="w-full h-44 object-cover">
+          <div class="p-2.5 bg-slate-50 text-[11px] font-bold text-slate-700">कस्टमर सर्विस काउंटर</div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-xs">
+          <img src="images/shop-workstation.jpg" alt="कम्प्यूटर वर्कस्टेशन" class="w-full h-44 object-cover">
+          <div class="p-2.5 bg-slate-50 text-[11px] font-bold text-slate-700">डिजिटल वर्कस्टेशन व प्रिंटर</div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-xs">
+          <img src="images/shop-accessories.jpg" alt="मोबाइल एक्सेसरीज" class="w-full h-44 object-cover">
+          <div class="p-2.5 bg-slate-50 text-[11px] font-bold text-slate-700">मोबाइल एक्सेसरीज व चार्जर डिस्प्ले</div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ================= COMPACT FOOTER ================= -->
+  <footer class="bg-slate-950 text-slate-400 text-xs py-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-6">
+        <div>
+          <h4 class="text-white font-bold text-sm mb-2">हेमंत ई-मित्र एवं मोबाइल</h4>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            राजस्थान सरकार द्वारा अधिकृत ई-मित्र कियोस्क। विश्वसनीयता एवं त्वरित सेवा हमारा संकल्प है।
+          </p>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-sm mb-2">दुकान का सटीक पता</h4>
+          <p class="text-slate-300">70/13, गुलाब बाड़ी, मेयो कॉलेज गेट के पास, अजमेर (305007)</p>
+          <a href="https://share.google/nCwB6sUEXRJrtbm10" target="_blank" class="inline-flex items-center gap-1.5 text-amber-400 hover:underline mt-2 font-bold">
+            <i class="fa-solid fa-map-location-dot"></i> Google Maps लोकेशन
+          </a>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-sm mb-2">दुकान समय (Timings)</h4>
+          <p class="text-slate-300">सोमवार से रविवार: <strong>9:00 AM - 9:00 PM</strong></p>
+          <p class="text-emerald-400 mt-1 font-semibold">सातों दिन सेवा में उपस्थित</p>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-sm mb-2">सीधा संपर्क</h4>
+          <p class="text-slate-300">संचालक: हेमंत जी</p>
+          <p class="text-slate-300 mt-1"><i class="fa-solid fa-phone text-amber-400 mr-1"></i> +91 9829611435</p>
+          <p class="text-slate-300 mt-1"><i class="fa-solid fa-envelope text-amber-400 mr-1"></i> hkpemitra@gmail.com</p>
+        </div>
+      </div>
+      <div class="border-t border-slate-800 pt-4 text-center text-slate-500">
+        © 2026 हेमंत ई-मित्र एवं मोबाइल स्टोर (70/13 गुलाब बाड़ी, अजमेर). सर्वाधिकार सुरक्षित.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MOBILE BOTTOM FLOATING BAR ================= -->
+  <div class="fixed bottom-0 inset-x-0 bg-white/95 backdrop-blur-md border-t border-slate-200 py-2 px-4 flex items-center justify-around z-50 md:hidden shadow-lg">
+    <a href="index.html" class="flex flex-col items-center text-slate-600 hover:text-blue-600">
+      <i class="fa-solid fa-house text-base"></i>
+      <span class="text-[10px] font-bold mt-0.5">होम</span>
+    </a>
+    <a href="services.html" class="flex flex-col items-center text-slate-600 hover:text-blue-600">
+      <i class="fa-solid fa-shapes text-base"></i>
+      <span class="text-[10px] font-bold mt-0.5">सेवाएं</span>
+    </a>
+    <a href="documents.html" class="flex flex-col items-center text-slate-600 hover:text-blue-600">
+      <i class="fa-solid fa-clipboard-check text-base"></i>
+      <span class="text-[10px] font-bold mt-0.5">कागजात</span>
+    </a>
+    <a href="about.html" class="flex flex-col items-center text-slate-600 hover:text-blue-600">
+      <i class="fa-solid fa-user-tie text-base"></i>
+      <span class="text-[10px] font-bold mt-0.5">परिचय</span>
+    </a>
+    <a href="contact.html" class="flex flex-col items-center text-blue-600 font-bold">
+      <i class="fa-solid fa-location-dot text-base"></i>
+      <span class="text-[10px] font-bold mt-0.5">संपर्क</span>
+    </a>
+  </div>
+
+  <!-- JavaScript for WhatsApp Message Form -->
+  <script>
+    function sendToWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById('user-name').value.trim();
+      const phone = document.getElementById('user-phone').value.trim();
+      const service = document.getElementById('service-select').value;
+      const note = document.getElementById('user-message').value.trim();
+
+      let msg = `नमस्ते हेमंत जी,\nमेरा नाम: ${name}\n`;
+      if (phone) msg += `मोबाइल: ${phone}\n`;
+      msg += `मुझे सेवा चाहिए: *${service}*\n`;
+      if (note) msg += `विवरण/शंका: ${note}\n`;
+      msg += `कृपया इसके लिए आवश्यक दस्तावेज व समय बताएं। धन्यवाद!`;
+
+      const encodedMsg = encodeURIComponent(msg);
+      const url = `https://wa.me/919829611435?text=${encodedMsg}`;
+      window.open(url, '_blank');
+    }
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+  </script>
+</body>
+</html>

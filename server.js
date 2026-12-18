@@ -12,10 +12,13 @@ const MIME_TYPES = {
   '.jpg': 'image/jpeg',
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
+  '.xml': 'application/xml; charset=utf-8',
+  '.txt': 'text/plain; charset=utf-8',
 };
 
 const server = http.createServer((req, res) => {
-  let filePath = path.join(__dirname, req.url === '/' ? 'index.html' : req.url);
+  const reqPath = (req.url || '/').split('?')[0];
+  let filePath = path.join(__dirname, reqPath === '/' ? 'index.html' : reqPath);
   filePath = path.normalize(filePath);
 
   // Security check: ensure path stays inside root directory

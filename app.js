@@ -4,11 +4,47 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
+  initLanguagePersistence();
   initStoreStatus();
   initMobileMenu();
   updateFooterYear();
   initSearchInput();
 });
+
+// 0. Bilingual Language Persistence (Hindi <-> English across all pages)
+function setSiteLang(lang) {
+  try {
+    localStorage.setItem('hemant_site_lang', lang);
+  } catch (e) {}
+}
+
+function initLanguagePersistence() {
+  const currentLang = document.documentElement.lang === 'en' ? 'en' : 'hi';
+  try {
+    localStorage.setItem('hemant_site_lang', currentLang);
+  } catch (e) {}
+
+  // Ensure any dynamic internal links on English pages stay on -en versions
+  if (currentLang === 'en') {
+    const pageMap = {
+      'index.html': 'en.html',
+      'services.html': 'services-en.html',
+      'forms.html': 'forms-en.html',
+      'documents.html': 'documents-en.html',
+      'about.html': 'about-en.html',
+      'contact.html': 'contact-en.html'
+    };
+    document.querySelectorAll('a[href]').forEach(link => {
+      if (link.dataset.langSwitch === 'true') return;
+      const href = link.getAttribute('href');
+      if (!href || href.startsWith('http') || href.startsWith('tel:') || href.startsWith('mailto:') || href.startsWith('#')) return;
+      const [base, hash] = href.split('#');
+      if (pageMap[base]) {
+        link.setAttribute('href', pageMap[base] + (hash ? '#' + hash : ''));
+      }
+    });
+  }
+}
 
 // 1. Dynamic Store Open / Closed Status (9:00 AM to 9:00 PM IST)
 function initStoreStatus() {
